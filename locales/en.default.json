@@ -87,6 +87,7 @@
       "added_to_cart": "Added to your cart!",
       "sold_out_badge": "Sold out",
       "on_sale_badge": "On sale",
+      "sale_badge": "Sale",
       "discount_badge_html": "Save {{ savings }}",
       "sku": "SKU:",
       "variant": "Variant",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "Regular price",
       "sale_price": "Sale price",
-      "from_price_html": "From {{ price_min }}"
+      "from_price_html": "From {{ price_min }}",
+      "comp_value": "Comp value",
+      "pricing_policy": "Pricing Policy"
     },
     "quantity": {
       "label": "Quantity",

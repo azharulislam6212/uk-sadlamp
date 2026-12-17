@@ -87,6 +87,7 @@
       "added_to_cart": "Pridané do košíka!",
       "sold_out_badge": "Vypredané",
       "on_sale_badge": "Výpredaj",
+      "sale_badge": "Výpredaj",
       "discount_badge_html": "Ušetríte {{ savings }}",
       "sku": "SKU:",
       "variant": "Variant",
@@ -111,7 +112,9 @@
     "price": {
       "regular_price": "Bežná cena",
       "sale_price": "Predajná cena",
-      "from_price_html": "Od {{ price_min }}"
+      "from_price_html": "Od {{ price_min }}",
+      "comp_value": "Porovnávacia hodnota",
+      "pricing_policy": "Cenová politika"
     },
     "quantity": {
       "label": "Množstvo",

@@ -39,11 +39,9 @@
           }
         },
         "ca68d09a-060a-4cf0-878a-21223fdab9a4": {
-          "type": "shopify://apps/klarna-on-site-messaging/blocks/app-block/b95936a9-74b6-4a95-8103-6a1b6459c25e",
+          "type": "shopify://apps/klarna-promotional-messaging/blocks/app-block/b95936a9-74b6-4a95-8103-6a1b6459c25e",
           "settings": {
             "data_key": "credit-promotion-auto-size",
-            "locale_option": "geolocation",
-            "locale_fallback": "",
             "theme": "dark",
             "topPadding": "0",
             "bottomPadding": "0",

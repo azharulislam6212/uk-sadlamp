@@ -87,6 +87,7 @@
       "added_to_cart": "Προστέθηκε στο καλάθι σας!",
       "sold_out_badge": "Εξαντλήθηκε",
       "on_sale_badge": "Σε προσφορά",
+      "sale_badge": "Έκπτωση",
       "discount_badge_html": "Εξοικονομήστε {{ savings }}",
       "sku": "SKU:",
       "variant": "Παραλλαγή",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "Κανονική τιμή",
       "sale_price": "Τιμή πώλησης",
-      "from_price_html": "Από {{ price_min }}"
+      "from_price_html": "Από {{ price_min }}",
+      "comp_value": "Συγκριτική αξία",
+      "pricing_policy": "Πολιτική τιμών"
     },
     "quantity": {
       "label": "Ποσότητα",

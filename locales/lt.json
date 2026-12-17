@@ -87,6 +87,7 @@
       "added_to_cart": "Įdėta į jūsų krepšelį!",
       "sold_out_badge": "Išparduota",
       "on_sale_badge": "Išpardavimas",
+      "sale_badge": "Išpardavimas",
       "discount_badge_html": "Sutaupykite {{ savings }}",
       "sku": "Prekės kodas:",
       "variant": "Variantas",
@@ -109,7 +110,9 @@
     "price": {
       "regular_price": "Įprasta kaina",
       "sale_price": "Pardavimo kaina",
-      "from_price_html": "Nuo {{ price_min }}"
+      "from_price_html": "Nuo {{ price_min }}",
+      "comp_value": "Palyginamoji vertė",
+      "pricing_policy": "Kainodaros politika"
     },
     "quantity": {
       "label": "Kiekis",

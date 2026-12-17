@@ -35,9 +35,24 @@
         </variant-sku>
 
       {%- when 'price' -%}
+        {%- liquid
+          comment
+            Pricing Policy ("Comp value" link + popup): main product page only, and only when at least one variant has a
+            compare-at price. The link hides itself for variants that are not on sale (see snippet "price-list").
+          endcomment
+          assign pricing_policy_id = ''
+          if settings.enable_pricing_policy and update_url
+            for pricing_variant in product.variants
+              if pricing_variant.compare_at_price > pricing_variant.price
+                assign pricing_policy_id = 'PricingPolicy-' | append: section.id
+                break
+              endif
+            endfor
+          endif
+        -%}
         <div class="product-info__price">
           <div class="rating-with-text">
-            {%- render 'price-list', variant: product.selected_or_first_available_variant, form_id: product_form_id, size: 'lg', block: block -%}
+            {%- render 'price-list', variant: product.selected_or_first_available_variant, form_id: product_form_id, size: 'lg', block: block, pricing_policy_id: pricing_policy_id -%}
             {%- render 'product-badges', types: 'sold_out, discount', product: product, form_id: product_form_id, class: 'product-info__badge-list' -%}
 
             {%- comment -%}If the next block is a rating block, then we add it as part of this one to have it inline{%- endcomment -%}
@@ -58,6 +73,10 @@
                 {{ 'product.general.shipping_policy_html' | t: link: shop.shipping_policy.url }}
               {%- endif -%}
             </p>
+          {%- endif -%}
+
+          {%- if pricing_policy_id != blank -%}
+            {%- render 'pricing-policy-modal', id: pricing_policy_id -%}
           {%- endif -%}
         </div>
 

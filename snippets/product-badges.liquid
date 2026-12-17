@@ -41,7 +41,30 @@ Supported variables
         {%- endif -%}
 
       {%- when 'discount' -%}
-        {%- if settings.show_discount -%}
+        {%- if settings.show_sale_badge -%}
+          {%- comment -%}
+          "Sale" badge (Theme settings > Product card > Show "Sale" badge), shown in place of the discount badge. On the product
+          page (form_id set) it follows the selected variant: without a discount-mode attribute, the theme's <on-sale-badge>
+          element only toggles its visibility and keeps the text. On cards it follows the price shown on the card.
+          {%- endcomment -%}
+          {%- assign sale_badge_variant = variant -%}
+
+          {%- if form_id == blank and product.price_varies -%}
+            {%- assign sale_badge_variant = product.variants | sort: 'price' | first -%}
+          {%- endif -%}
+
+          {%- assign show_sale_badge = false -%}
+
+          {%- if variant.available and sale_badge_variant.compare_at_price > sale_badge_variant.price -%}
+            {%- assign show_sale_badge = true -%}
+          {%- endif -%}
+
+          {%- if form_id != blank or show_sale_badge -%}
+            <on-sale-badge {% unless show_sale_badge %}hidden{% endunless %} {% if form_id != blank %}form="{{ form_id }}"{% endif %} class="badge badge--sale">
+              {{- 'product.general.sale_badge' | t -}}
+            </on-sale-badge>
+          {%- endif -%}
+        {%- elsif settings.show_discount -%}
           {%- assign is_variant_on_sale = false -%}
 
           {%- if variant.available and variant.compare_at_price > variant.price -%}

@@ -40,6 +40,7 @@
     "product_rating_mode": "rating",
     "product_color_display": "swatch",
     "product_info_alignment": "start",
+    "pricing_policy_alignment": "justify",
     "favicon": "shopify://shop_images/Untitled_1080_x_1080px_9e954349-3fbf-459e-81d4-26b79589382f.png",
     "checkout_logo_image": "shopify://shop_images/Untitled_design_23_2_4fb59ef2-5908-4092-835d-d1293789bae7.png",
     "checkout_logo_position": "center",

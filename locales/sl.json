@@ -87,6 +87,7 @@
       "added_to_cart": "Dodano v vašo košarico!",
       "sold_out_badge": "Razprodano",
       "on_sale_badge": "Znižano",
+      "sale_badge": "Razprodaja",
       "discount_badge_html": "Prihranek {{ savings }}",
       "sku": "SKU:",
       "variant": "Različica",
@@ -110,7 +111,9 @@
     "price": {
       "regular_price": "Redna cena",
       "sale_price": "Znižana cena",
-      "from_price_html": "Že od {{ price_min }}"
+      "from_price_html": "Že od {{ price_min }}",
+      "comp_value": "Primerjalna vrednost",
+      "pricing_policy": "Cenovna politika"
     },
     "quantity": {
       "label": "Količina",

@@ -17,6 +17,8 @@ Supported variables
 * size: can be either empty (assumed to be normal size) or "lg"
 * form_id: if specified, the prices are updated dynamically based on the form update
 * alignment: can be "center" to align the prices
+* pricing_policy_id: optional id of the Pricing Policy popup (snippet "pricing-policy-modal"). When set (product page only),
+  a "Comp value" link is shown under the compare-at price. It hides itself when the selected variant is not on sale.
 {%- endcomment -%}
 
 {%- case size -%}
@@ -50,15 +52,28 @@ Supported variables
       {%- endif -%}
     </sale-price>
 
-    <compare-at-price {% if form_id %}form="{{ form_id }}"{% endif %} {% unless variant.compare_at_price > variant.price %}hidden{% endunless %} class="{{ compare_at_price_classes }}">
-      <span class="sr-only">{{ 'product.price.regular_price' | t }}</span>
+    <span class="price-list__compare{% if pricing_policy_id != blank %} price-list__compare--has-comp-value{% endif %}">
+      <compare-at-price {% if form_id %}form="{{ form_id }}"{% endif %} {% unless variant.compare_at_price > variant.price %}hidden{% endunless %} class="{{ compare_at_price_classes }}">
+        <span class="sr-only">{{ 'product.price.regular_price' | t }}</span>
 
-      {%- if settings.currency_code_enabled -%}
-        {{- variant.compare_at_price | money_with_currency -}}
-      {%- else -%}
-        {{- variant.compare_at_price | money -}}
+        {%- if settings.currency_code_enabled -%}
+          {{- variant.compare_at_price | money_with_currency -}}
+        {%- else -%}
+          {{- variant.compare_at_price | money -}}
+        {%- endif -%}
+      </compare-at-price>
+
+      {%- if pricing_policy_id != blank -%}
+        <button type="button" class="pricing-policy__button" aria-controls="{{ pricing_policy_id }}" aria-haspopup="dialog" aria-expanded="false">
+          {{- 'product.price.comp_value' | t -}}
+          <svg class="pricing-policy__icon" aria-hidden="true" focusable="false" width="9" height="9" viewBox="0 0 16 16" fill="none">
+            <circle cx="8" cy="8" r="7.25" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M8 7v4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="8" cy="4.75" r="0.9" fill="currentColor"/>
+          </svg>
+        </button>
       {%- endif -%}
-    </compare-at-price>
+    </span>
   {%- elsif line_item != blank -%}
     {%- comment -%}
     --------------------------------------------------------------------------------------------------------------------

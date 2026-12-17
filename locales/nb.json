@@ -87,6 +87,7 @@
       "added_to_cart": "Lagt til i handlekurv!",
       "sold_out_badge": "Utsolgt",
       "on_sale_badge": "På salg",
+      "sale_badge": "Salg",
       "discount_badge_html": "Spar {{ savings }}",
       "sku": "SKU:",
       "variant": "Variant",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "Normalpris",
       "sale_price": "Salgspris",
-      "from_price_html": "Fra {{ price_min }}"
+      "from_price_html": "Fra {{ price_min }}",
+      "comp_value": "Sammenligningsverdi",
+      "pricing_policy": "Prispolicy"
     },
     "quantity": {
       "label": "Antall",

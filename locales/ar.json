@@ -87,6 +87,7 @@
       "added_to_cart": "تمت الإضافة إلى سلة التسوق!",
       "sold_out_badge": "نفد من المخزون",
       "on_sale_badge": "تخفيض",
+      "sale_badge": "تخفيض",
       "discount_badge_html": "وفِّر {{ savings }}",
       "sku": "وحدة إدارة المخزون:",
       "variant": "متغير",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "السعر قبل الخصم",
       "sale_price": "السعر بعد الخصم",
-      "from_price_html": "السعر من {{ price_min }}"
+      "from_price_html": "السعر من {{ price_min }}",
+      "comp_value": "القيمة المرجعية",
+      "pricing_policy": "سياسة التسعير"
     },
     "quantity": {
       "label": "الكمية",

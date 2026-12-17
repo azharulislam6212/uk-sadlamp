@@ -87,6 +87,7 @@
       "added_to_cart": "Pievienots grozam!",
       "sold_out_badge": "Izpārdots",
       "on_sale_badge": "Atlaide",
+      "sale_badge": "Izpārdošana",
       "discount_badge_html": "{{ savings }} ietaupījums",
       "sku": "SKU:",
       "variant": "Variants",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "Standarta cena",
       "sale_price": "Akcijas cena",
-      "from_price_html": "No {{ price_min }}"
+      "from_price_html": "No {{ price_min }}",
+      "comp_value": "Salīdzināmā vērtība",
+      "pricing_policy": "Cenu politika"
     },
     "quantity": {
       "label": "Daudzums",

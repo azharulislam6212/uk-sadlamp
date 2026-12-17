@@ -87,6 +87,7 @@
       "added_to_cart": "Toegevoegd aan je winkelwagen!",
       "sold_out_badge": "Uitverkocht",
       "on_sale_badge": "Aanbieding",
+      "sale_badge": "Sale",
       "discount_badge_html": "Bespaar {{ savings }}",
       "sku": "SKU:",
       "variant": "Variant",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "Normale prijs",
       "sale_price": "Aanbiedingsprijs",
-      "from_price_html": "Van {{ price_min }}"
+      "from_price_html": "Van {{ price_min }}",
+      "comp_value": "Vergelijkingswaarde",
+      "pricing_policy": "Prijsbeleid"
     },
     "quantity": {
       "label": "Aantal",

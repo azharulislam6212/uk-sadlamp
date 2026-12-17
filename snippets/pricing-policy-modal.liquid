@@ -1,0 +1,46 @@
+{%- comment -%}
+----------------------------------------------------------------------------------------------------------------------
+PRICING POLICY POPUP ("Comp value")
+----------------------------------------------------------------------------------------------------------------------
+
+Popup opened by the "Comp value" link under the compare-at price on the product page (see snippet "price-list",
+parameter "pricing_policy_id"). Content comes from Theme settings > Pricing Policy.
+
+It uses the theme's own dialog system: <pricing-policy-modal> extends the theme's DialogElement (assets/custom.js),
+so it gets the same focus trap, Esc to close, scroll lock and [aria-controls] toggles as the other theme dialogs.
+
+********************************************
+Supported variables
+********************************************
+
+* id: the popup id (must match the "pricing_policy_id" passed to the "price-list" snippet)
+{%- endcomment -%}
+
+{%- liquid
+  assign pricing_policy_title = settings.pricing_policy_title
+  if pricing_policy_title == blank
+    assign pricing_policy_title = 'product.price.pricing_policy' | t
+  endif
+-%}
+
+<pricing-policy-modal id="{{ id }}" class="pricing-policy-modal" aria-label="{{ pricing_policy_title | escape }}" tabindex="-1" inert>
+  <div class="pricing-policy-modal__overlay" data-pricing-policy-close></div>
+
+  <div class="pricing-policy-modal__content">
+    <button type="button" class="pricing-policy-modal__close" data-pricing-policy-close aria-label="{{ 'general.accessibility.close' | t | escape }}">
+      {%- render 'icon' with 'close' -%}
+    </button>
+
+    <p class="pricing-policy-modal__heading">{{ pricing_policy_title | escape }}</p>
+
+    {%- if settings.pricing_policy_subheading != blank -%}
+      <p class="pricing-policy-modal__subheading">{{ settings.pricing_policy_subheading | escape }}</p>
+    {%- endif -%}
+
+    {%- if settings.pricing_policy_content != blank -%}
+      <div class="pricing-policy-modal__text pricing-policy-modal__text--{{ settings.pricing_policy_alignment | default: 'left' }}">
+        {{- settings.pricing_policy_content -}}
+      </div>
+    {%- endif -%}
+  </div>
+</pricing-policy-modal>

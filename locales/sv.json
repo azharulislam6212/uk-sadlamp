@@ -87,6 +87,7 @@
       "added_to_cart": "Tillagt i din varukorg!",
       "sold_out_badge": "Utsåld",
       "on_sale_badge": "Till salu",
+      "sale_badge": "Rea",
       "discount_badge_html": "Spara {{savings }}",
       "sku": "SKU:",
       "variant": "Variant",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "Pris",
       "sale_price": "REA-pris",
-      "from_price_html": "Från {{ price_min }}"
+      "from_price_html": "Från {{ price_min }}",
+      "comp_value": "Jämförelsevärde",
+      "pricing_policy": "Prispolicy"
     },
     "quantity": {
       "label": "Antal",

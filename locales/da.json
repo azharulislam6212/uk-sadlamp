@@ -87,6 +87,7 @@
       "added_to_cart": "Føjet til din indkøbskurv!",
       "sold_out_badge": "Udsolgt",
       "on_sale_badge": "På tilbud",
+      "sale_badge": "Udsalg",
       "discount_badge_html": "Spar {{ savings }}",
       "sku": "SKU:",
       "variant": "Variant",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "Normalpris",
       "sale_price": "Salgspris",
-      "from_price_html": "Fra {{ price_min }}"
+      "from_price_html": "Fra {{ price_min }}",
+      "comp_value": "Sammenligningsværdi",
+      "pricing_policy": "Prispolitik"
     },
     "quantity": {
       "label": "Antal",

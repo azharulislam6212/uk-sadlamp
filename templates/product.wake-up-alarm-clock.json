@@ -23,17 +23,6 @@
             "heading_tag": "h2"
           }
         },
-        "daeb318a-2bd3-497f-802f-d48f6e371dea": {
-          "type": "shopify://apps/product-reviews/blocks/star_rating/bae150af-8da8-48b2-9867-398188115e5f",
-          "disabled": true,
-          "settings": {
-            "stars_fill_color": "#fdc95b",
-            "star_size": 21,
-            "text_align": "flex-start",
-            "product": "{{product}}",
-            "stars_text_empty": "No reviews"
-          }
-        },
         "judge_me_reviews_preview_badge_9bm8QJ": {
           "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
           "settings": {}
@@ -50,11 +39,9 @@
           }
         },
         "ca68d09a-060a-4cf0-878a-21223fdab9a4": {
-          "type": "shopify://apps/klarna-on-site-messaging/blocks/app-block/b95936a9-74b6-4a95-8103-6a1b6459c25e",
+          "type": "shopify://apps/klarna-promotional-messaging/blocks/app-block/b95936a9-74b6-4a95-8103-6a1b6459c25e",
           "settings": {
             "data_key": "credit-promotion-badge",
-            "locale_option": "geolocation",
-            "locale_fallback": "",
             "theme": "dark",
             "topPadding": "0",
             "bottomPadding": "0",
@@ -152,7 +139,6 @@
       "block_order": [
         "vendor",
         "title",
-        "daeb318a-2bd3-497f-802f-d48f6e371dea",
         "judge_me_reviews_preview_badge_9bm8QJ",
         "badges",
         "price",
@@ -456,16 +442,6 @@
     },
     "1691703966b7fef728": {
       "type": "apps",
-      "blocks": {
-        "d4cd989c-ffeb-476f-8ae3-394d83d18eff": {
-          "type": "shopify://apps/product-reviews/blocks/reviews/bae150af-8da8-48b2-9867-398188115e5f",
-          "disabled": true,
-          "settings": {}
-        }
-      },
-      "block_order": [
-        "d4cd989c-ffeb-476f-8ae3-394d83d18eff"
-      ],
       "settings": {
         "full_width": true,
         "remove_vertical_spacing": false,
@@ -523,18 +499,12 @@
     "17005149864f5cc097": {
       "type": "apps",
       "blocks": {
-        "fb4affb5-5849-4d78-bf4c-f72ba54e9b54": {
-          "type": "shopify://apps/product-reviews/blocks/reviews/bae150af-8da8-48b2-9867-398188115e5f",
-          "disabled": true,
-          "settings": {}
-        },
         "judge_me_reviews_review_widget_tdnjTF": {
           "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
           "settings": {}
         }
       },
       "block_order": [
-        "fb4affb5-5849-4d78-bf4c-f72ba54e9b54",
         "judge_me_reviews_review_widget_tdnjTF"
       ],
       "settings": {

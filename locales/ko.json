@@ -87,6 +87,7 @@
       "added_to_cart": "장바구니에 추가되었습니다!",
       "sold_out_badge": "매진",
       "on_sale_badge": "할인",
+      "sale_badge": "세일",
       "discount_badge_html": "{{ savings }} 할인",
       "sku": "SKU:",
       "variant": "품목 옵션",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "정상 가격",
       "sale_price": "할인 가격",
-      "from_price_html": "{{ price_min }}부터"
+      "from_price_html": "{{ price_min }}부터",
+      "comp_value": "비교 가격",
+      "pricing_policy": "가격 정책"
     },
     "quantity": {
       "label": "수량",

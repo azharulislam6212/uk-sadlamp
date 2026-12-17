@@ -183,6 +183,13 @@ note that this may have impact on different places.
     --sold-out-badge-text: {% if product_sold_out_badge_brightness < 150 %}255 255 255{% else %}0 0 0{% endif %};
     --primary-badge-background: {{ settings.product_primary_badge_background.rgb }};
     --primary-badge-text: {% if product_primary_badge_brightness < 150 %}255 255 255{% else %}0 0 0{% endif %};
+    --sale-badge-background: {{ settings.sale_badge_background | default: '#FF0000' }};
+    --sale-badge-text: {{ settings.sale_badge_text | default: '#FFFFFF' }};
+
+    /* Price colors (Theme settings > Colors > Price color) */
+    --price-regular-color: {{ settings.colors_price_regular | default: '#1a1a1a' }};
+    --price-sale-color: {{ settings.colors_price_sale | default: '#FF0000' }};
+    --price-compare-color: {{ settings.colors_price_compare | default: '#686868' }};
     --star-color: {{ settings.product_rating_color.rgb }};
     --product-card-background: {{ settings.product_card_background.rgb }};
     --product-card-text: {{ settings.product_card_text_color.rgb }};

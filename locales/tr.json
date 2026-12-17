@@ -87,6 +87,7 @@
       "added_to_cart": "Sepetinize eklendi!",
       "sold_out_badge": "Tükendi",
       "on_sale_badge": "İndirimde",
+      "sale_badge": "İndirim",
       "discount_badge_html": "{{ savings }} tasarruf edin",
       "sku": "SKU:",
       "variant": "Çeşit",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "Normal fiyat",
       "sale_price": "İndirimli fiyat",
-      "from_price_html": "{{ price_min }}'den başlayan"
+      "from_price_html": "{{ price_min }}'den başlayan",
+      "comp_value": "Karşılaştırma değeri",
+      "pricing_policy": "Fiyatlandırma politikası"
     },
     "quantity": {
       "label": "Miktar",

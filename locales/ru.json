@@ -87,6 +87,7 @@
       "added_to_cart": "Добавлено в корзину!",
       "sold_out_badge": "Нет в наличии",
       "on_sale_badge": "Распродажа",
+      "sale_badge": "Распродажа",
       "discount_badge_html": "Сэкономьте {{ savings }}",
       "sku": "Артикул:",
       "variant": "Вариант",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "Обычная цена",
       "sale_price": "Цена по акции",
-      "from_price_html": "От {{ price_min }}"
+      "from_price_html": "От {{ price_min }}",
+      "comp_value": "Сравнительная стоимость",
+      "pricing_policy": "Ценовая политика"
     },
     "quantity": {
       "label": "Количество",

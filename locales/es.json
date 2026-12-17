@@ -87,6 +87,7 @@
       "added_to_cart": "Añadido a la cesta",
       "sold_out_badge": "Agotado",
       "on_sale_badge": "Oferta",
+      "sale_badge": "Oferta",
       "discount_badge_html": "Ahorra {{ savings }}",
       "sku": "SKU:",
       "variant": "Variante",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "Precio normal",
       "sale_price": "Precio de oferta",
-      "from_price_html": "Desde {{ price_min }}"
+      "from_price_html": "Desde {{ price_min }}",
+      "comp_value": "Valor comparativo",
+      "pricing_policy": "Política de precios"
     },
     "quantity": {
       "label": "Cantidad",

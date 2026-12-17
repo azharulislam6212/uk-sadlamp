@@ -87,6 +87,7 @@
       "added_to_cart": "Lisätty ostoskoriin!",
       "sold_out_badge": "Loppuunmyyty",
       "on_sale_badge": "Alennuksessa",
+      "sale_badge": "Ale",
       "discount_badge_html": "Säästä {{ savings }}",
       "sku": "Tuotekoodi:",
       "variant": "Variaatio",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "Normaali hinta",
       "sale_price": "Alennushinta",
-      "from_price_html": "Alkaen {{ price_min }}"
+      "from_price_html": "Alkaen {{ price_min }}",
+      "comp_value": "Vertailuarvo",
+      "pricing_policy": "Hinnoittelukäytäntö"
     },
     "quantity": {
       "label": "Määrä",

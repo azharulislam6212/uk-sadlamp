@@ -87,6 +87,7 @@
       "added_to_cart": "已加入購物車！",
       "sold_out_badge": "已售完",
       "on_sale_badge": "特價",
+      "sale_badge": "特價",
       "discount_badge_html": "省下 {{ savings }}",
       "sku": "商品貨號 (SKU)：",
       "variant": "變體",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "原價",
       "sale_price": "促銷價",
-      "from_price_html": "{{ price_min }} 起"
+      "from_price_html": "{{ price_min }} 起",
+      "comp_value": "參考價值",
+      "pricing_policy": "定價政策"
     },
     "quantity": {
       "label": "數量",

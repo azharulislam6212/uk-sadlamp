@@ -87,6 +87,7 @@
       "added_to_cart": "Додано в кошик!",
       "sold_out_badge": "Розпродано",
       "on_sale_badge": "Розпродаж",
+      "sale_badge": "Розпродаж",
       "discount_badge_html": "Заощадьте {{ savings }}",
       "sku": "Артикул:",
       "variant": "Варіант",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "Звичайна ціна",
       "sale_price": "Ціна зі знижкою",
-      "from_price_html": "Від {{ price_min }}"
+      "from_price_html": "Від {{ price_min }}",
+      "comp_value": "Порівняльна вартість",
+      "pricing_policy": "Цінова політика"
     },
     "quantity": {
       "label": "Кількість",

@@ -87,6 +87,7 @@
       "added_to_cart": "התווסף לעגלת הקניות שלך!",
       "sold_out_badge": "אזל מהמלאי",
       "on_sale_badge": "במבצע",
+      "sale_badge": "מבצע",
       "discount_badge_html": "חסוך {{ savings }}",
       "sku": "מקט:",
       "variant": "וריאנט",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "מחיר רגיל",
       "sale_price": "מחיר מבצע",
-      "from_price_html": "מ-{{ price_min }}"
+      "from_price_html": "מ-{{ price_min }}",
+      "comp_value": "ערך להשוואה",
+      "pricing_policy": "מדיניות תמחור"
     },
     "quantity": {
       "label": "כמות",

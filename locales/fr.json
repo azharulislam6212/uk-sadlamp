@@ -87,6 +87,7 @@
       "added_to_cart": "Produit ajouté au panier !",
       "sold_out_badge": "En rupture",
       "on_sale_badge": "Promo",
+      "sale_badge": "Promo",
       "discount_badge_html": "Economisez {{ savings }}",
       "sku": "SKU:",
       "variant": "Variant",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "Prix normal",
       "sale_price": "Prix de vente",
-      "from_price_html": "A partir de {{ price_min }}"
+      "from_price_html": "A partir de {{ price_min }}",
+      "comp_value": "Valeur comparative",
+      "pricing_policy": "Politique tarifaire"
     },
     "quantity": {
       "label": "Quantité",

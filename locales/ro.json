@@ -87,6 +87,7 @@
       "added_to_cart": "Adăugat în coș!",
       "sold_out_badge": "Stoc epuizat",
       "on_sale_badge": "Reducere",
+      "sale_badge": "Reducere",
       "discount_badge_html": "Economisește {{ savings }}",
       "sku": "SKU:",
       "variant": "Variantă",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "Preț normal",
       "sale_price": "Preț redus",
-      "from_price_html": "De la {{ price_min }}"
+      "from_price_html": "De la {{ price_min }}",
+      "comp_value": "Valoare comparativă",
+      "pricing_policy": "Politica de prețuri"
     },
     "quantity": {
       "label": "Cantitate",

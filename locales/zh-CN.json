@@ -87,6 +87,7 @@
       "added_to_cart": "已添加到购物车！",
       "sold_out_badge": "已售罄",
       "on_sale_badge": "特价",
+      "sale_badge": "促销",
       "discount_badge_html": "节省 {{ savings }}",
       "sku": "SKU：",
       "variant": "多属性",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "原价",
       "sale_price": "促销价格",
-      "from_price_html": "{{ price_min }} 起"
+      "from_price_html": "{{ price_min }} 起",
+      "comp_value": "参考价值",
+      "pricing_policy": "定价政策"
     },
     "quantity": {
       "label": "数量",

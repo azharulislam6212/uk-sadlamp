@@ -87,6 +87,7 @@
       "added_to_cart": "カートに追加されました！",
       "sold_out_badge": "売り切れ",
       "on_sale_badge": "セール",
+      "sale_badge": "セール",
       "discount_badge_html": "{{ savings }}節約する",
       "sku": "SKU:",
       "variant": "バリエーション",
@@ -108,7 +109,9 @@
     "price": {
       "regular_price": "通常価格",
       "sale_price": "セール価格",
-      "from_price_html": "{{ price_min }}から"
+      "from_price_html": "{{ price_min }}から",
+      "comp_value": "比較価格",
+      "pricing_policy": "価格ポリシー"
     },
     "quantity": {
       "label": "数量",
