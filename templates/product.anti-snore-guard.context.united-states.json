@@ -1,0 +1,28 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.anti-snore-guard.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "offer_DNqThd": {
+          "settings": {
+            "title": "Free USA Delivery",
+            "content": "<p>Place your order before <strong>4pm</strong> and receive your <strong>Anti Snoring Mouth  Guard</strong> <strong>5-10 working days!</strong></p>"
+          }
+        }
+      }
+    }
+  }
+}

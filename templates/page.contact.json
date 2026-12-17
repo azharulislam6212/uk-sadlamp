@@ -1,0 +1,115 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "content_width": "80ch"
+      }
+    },
+    "71f61694-062d-45a0-82c9-1733757ca297": {
+      "type": "faq",
+      "blocks": {
+        "template--21246561648941__71f61694-062d-45a0-82c9-1733757ca297-item-1": {
+          "type": "item",
+          "settings": {
+            "title": "What is a S.A.D Lamp, and how does it work?",
+            "content": "<p>A sad lamp, or light therapy lamp, is designed to mimic natural sunlight. It helps combat Seasonal Affective Disorder (SAD) by providing the user with bright, white light that can improve mood and energy levels.</p>"
+          }
+        },
+        "template--21246561648941__71f61694-062d-45a0-82c9-1733757ca297-item-2": {
+          "type": "item",
+          "settings": {
+            "title": "What's your return policy and warranty for sad lamps?",
+            "content": "<p>We are so confident in our Solalamp - we offer a risk-free 60 day trial on all orders! In addition to this a 1 year manufacturer warranty.</p>"
+          }
+        },
+        "template--21246561648941__71f61694-062d-45a0-82c9-1733757ca297-item-3": {
+          "type": "item",
+          "settings": {
+            "title": "Does the SAD Lamp emit UV?",
+            "content": "<p>No, absolutely not. Solalamp S.A.D Therapy Lamps are designed to emit UV-free light. They produce a specific spectrum of light that is intended to mimic natural sunlight without the harmful ultraviolet (UV) rays. UV light can be damaging to the skin and eyes, so light therapy lamps are designed to provide the therapeutic benefits of light without the associated UV risks. </p><p>So even though the lamp may not be a UV Lamp, it still however helps with Vitamin D production by providing light in the right spectrum.</p>"
+          }
+        },
+        "46b5d8dc-c63e-4fa4-b1f5-901db83b8512": {
+          "type": "item",
+          "settings": {
+            "title": "How long does it take to see results from using a Solalamp?",
+            "content": "<p>Many users experience improved mood and energy levels within a few days to a few weeks of regular use. The key is consistency.</p>"
+          }
+        },
+        "eb355eff-757b-448b-8820-3bf5020a7fb6": {
+          "type": "item",
+          "settings": {
+            "title": "Who can benefit from using a Solalamp?",
+            "content": "<p>Solalamps are beneficial for anyone experiencing symptoms of SAD, winter blues, or those looking to improve their mood and energy during the darker months. They can also help shift workers and individuals with irregular schedules.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--21246561648941__71f61694-062d-45a0-82c9-1733757ca297-item-1",
+        "template--21246561648941__71f61694-062d-45a0-82c9-1733757ca297-item-2",
+        "template--21246561648941__71f61694-062d-45a0-82c9-1733757ca297-item-3",
+        "46b5d8dc-c63e-4fa4-b1f5-901db83b8512",
+        "eb355eff-757b-448b-8820-3bf5020a7fb6"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "subheading": "",
+        "title": "FAQ's",
+        "content": "",
+        "team_avatar": "shopify://shop_images/Untitled_1200_x_1400px_1400_x_1200px_200_x_200px_700_x_160px.png",
+        "team_avatar_width": 160,
+        "support_hours": "Our customer support is available Monday to Friday: 8am-8:30pm.",
+        "answer_time": "Average answer time: 8h",
+        "button_text": "",
+        "button_url": "",
+        "text_position": "center",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "accordion_background": "",
+        "accordion_text_color": ""
+      }
+    },
+    "contact": {
+      "type": "contact",
+      "settings": {
+        "full_width": true,
+        "subheading": "Contact Us",
+        "title": "Have a question?",
+        "content": "<p>Please contact us to confirm our return address. Our business address <strong>IS NOT</strong> our return address. You are responsible for ensuring your item is returned to the correct address. We are not held liable for any loss that may occur if your return item is sent to a wrong address. Items returned to us without first requesting a return will not be accepted.</p><p>Please fill out the form below and we will get back to you within 24 hours.</p><p>Alternatively you can contact us through one of the methods below:</p><p><strong>Business Address:</strong> AJ Sells LTD, 124 City Road, London, EC1V 2NX, United Kingdom</p><p><strong>Email Address: </strong>help@solalamp.co.uk</p>",
+        "text_position": "start",
+        "contact_form_size": "large",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "contact_background": "",
+        "contact_text_color": "",
+        "button_background": "",
+        "button_text_color": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "71f61694-062d-45a0-82c9-1733757ca297",
+    "contact"
+  ]
+}

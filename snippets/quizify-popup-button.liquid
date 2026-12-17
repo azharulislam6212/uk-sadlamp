@@ -1,0 +1,107 @@
+{%- comment -%}
+  Snippet: quizify-popup-button.liquid
+  Updated: adds a background "warm-up" so the popup is pre-built/hidden
+  before the visitor clicks, instead of loading everything at click time.
+{%- endcomment -%}
+
+<button type="button" class="quizify-popup-trigger button" style="width:100%;">
+  {{ button_text | default: 'Take the Quiz' }}
+</button>
+
+<style>
+  /* While we're preloading in the background, keep the popup invisible
+     so the visitor never sees a half-built flash of it. */
+  [id^="quizify-pop-"].quizify-preloading {
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
+</style>
+
+<script>
+(function () {
+  var HASH = '#quizify-pop-09efc63754f0ca0f075ce4afc8e40ac4&size=medium';
+  var preloaded = false;
+  var popupEl = null;
+
+  function getPopupEl() {
+    return document.querySelector('[id^="quizify-pop-"]');
+  }
+
+  // Triggers the hash quietly (popup hidden via CSS), waits for Quizify's
+  // script to build the popup element, then clears the hash so nothing
+  // visibly opens. Once done, `preloaded` is true and future opens should
+  // be near-instant (assuming Quizify keeps it mounted rather than rebuilding).
+  function preloadPopup(callback) {
+    if (preloaded) { if (callback) callback(); return; }
+
+    document.body.classList.add('quizify-preloading-active');
+    window.location.hash = HASH;
+
+    var attempts = 0;
+    var check = setInterval(function () {
+      attempts++;
+      popupEl = getPopupEl();
+
+      if (popupEl) {
+        popupEl.classList.add('quizify-preloading');
+        clearInterval(check);
+        preloaded = true;
+
+        // small buffer so any internal fetch/render has time to settle
+        setTimeout(function () {
+          history.replaceState(null, '', window.location.pathname + window.location.search);
+          if (callback) callback();
+        }, 300);
+      } else if (attempts > 100) { // ~10s safety cutoff, don't wait forever
+        clearInterval(check);
+        history.replaceState(null, '', window.location.pathname + window.location.search);
+        if (callback) callback();
+      }
+    }, 100);
+  }
+
+  function showPopup() {
+    if (popupEl) {
+      popupEl.classList.remove('quizify-preloading');
+    }
+    if (window.location.hash !== HASH) {
+      window.location.hash = HASH;
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    // Prevent auto-open if the URL already has this hash on load
+    if (window.location.hash.indexOf('quizify-pop') !== -1) {
+      history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
+
+    // Warm the popup up quietly once the browser has spare time
+    var start = function () { preloadPopup(); };
+    if ('requestIdleCallback' in window) {
+      requestIdleCallback(start, { timeout: 4000 });
+    } else {
+      setTimeout(start, 2000);
+    }
+
+    document.querySelectorAll('.quizify-popup-trigger').forEach(function (btn) {
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+
+        if (preloaded) {
+          showPopup();
+        } else {
+          // Visitor clicked before the idle-time preload kicked in —
+          // do it live now, then reveal as soon as it's ready.
+          preloadPopup(showPopup);
+        }
+      });
+
+      // Extra head start: begin preloading the moment there's any sign
+      // of intent, before the actual click.
+      btn.addEventListener('mouseenter', function () { preloadPopup(); }, { once: true });
+      btn.addEventListener('touchstart', function () { preloadPopup(); }, { once: true, passive: true });
+    });
+  });
+})();
+</script>

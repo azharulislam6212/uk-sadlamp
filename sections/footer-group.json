@@ -1,0 +1,140 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "newsletter": {
+          "type": "newsletter",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_23_2_4fb59ef2-5908-4092-835d-d1293789bae7.png",
+            "image_width": 220,
+            "heading_size": "h6",
+            "title": "Brighten up your inbox!",
+            "content": "<p></p><p><strong>Subscribe to our email!</strong></p>"
+          }
+        },
+        "links": {
+          "type": "links",
+          "settings": {
+            "menu": "footer",
+            "show_menu_title": true
+          }
+        },
+        "2998db38-f4d1-40d6-b562-391c0c6e5681": {
+          "type": "links",
+          "settings": {
+            "menu": "main-menu",
+            "show_menu_title": true
+          }
+        },
+        "119c46f3-7ecc-4895-b197-65355df7ee90": {
+          "type": "Contact-info",
+          "settings": {
+            "title": "Contact Us",
+            "phone": "",
+            "email": "help@solalamp.co.uk",
+            "address": "124 City Road, London, EC1V 2NX, United Kingdom",
+            "enable_Social": false,
+            "fb_link": "#",
+            "pintress_link": "#",
+            "insta_link": "#",
+            "youtube_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "newsletter",
+        "links",
+        "2998db38-f4d1-40d6-b562-391c0c6e5681",
+        "119c46f3-7ecc-4895-b197-65355df7ee90"
+      ],
+      "settings": {
+        "bg_color": "",
+        "show_payment_icons": true,
+        "show_country_selector": true,
+        "show_country_flag": true,
+        "show_country_name": true,
+        "show_locale_selector": true,
+        "enable_copyright_text": false,
+        "privacy_link": "#",
+        "term_link": "#"
+      }
+    },
+    "footer-ie": {
+      "type": "footer-ie",
+      "blocks": {
+        "newsletter": {
+          "type": "newsletter",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_23_2_4fb59ef2-5908-4092-835d-d1293789bae7.png",
+            "image_width": 220,
+            "heading_size": "h3",
+            "title": "Brighten up your inbox!",
+            "content": "<p>Get Mood-Boosting Tips from Sad Lamp Therapy Experts!</p><p></p>"
+          }
+        },
+        "links": {
+          "type": "links",
+          "settings": {
+            "menu": "footer",
+            "show_menu_title": true
+          }
+        },
+        "2998db38-f4d1-40d6-b562-391c0c6e5681": {
+          "type": "links",
+          "settings": {
+            "menu": "main-menu",
+            "show_menu_title": true
+          }
+        },
+        "119c46f3-7ecc-4895-b197-65355df7ee90": {
+          "type": "Contact-info",
+          "settings": {
+            "title": "Contact Us",
+            "phone": "",
+            "email": "Address: 77 Lower Camden Street, Dublin D02 XE80, Ireland",
+            "address": "Email Address: help@solalamp.ie",
+            "enable_Social": false,
+            "fb_link": "#",
+            "pintress_link": "#",
+            "insta_link": "#",
+            "youtube_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "newsletter",
+        "links",
+        "2998db38-f4d1-40d6-b562-391c0c6e5681",
+        "119c46f3-7ecc-4895-b197-65355df7ee90"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_color": "",
+        "show_payment_icons": true,
+        "show_country_selector": true,
+        "show_country_flag": true,
+        "show_country_name": true,
+        "show_locale_selector": true,
+        "enable_copyright_text": false,
+        "privacy_link": "#",
+        "term_link": "#"
+      }
+    }
+  },
+  "order": [
+    "footer",
+    "footer-ie"
+  ]
+}

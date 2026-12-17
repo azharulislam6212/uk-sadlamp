@@ -1,0 +1,584 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "vendor",
+          "disabled": true,
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h2"
+          }
+        },
+        "judge_me_reviews_preview_badge_wURtex": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": false
+          }
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "ca68d09a-060a-4cf0-878a-21223fdab9a4": {
+          "type": "shopify://apps/klarna-on-site-messaging/blocks/app-block/b95936a9-74b6-4a95-8103-6a1b6459c25e",
+          "settings": {
+            "data_key": "credit-promotion-badge",
+            "theme": "dark",
+            "topPadding": "0",
+            "bottomPadding": "0",
+            "messagePrefix": ""
+          }
+        },
+        "payment_terms": {
+          "type": "payment_terms",
+          "disabled": true,
+          "settings": {}
+        },
+        "separator": {
+          "type": "separator",
+          "disabled": true,
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "offer_DNqThd": {
+          "type": "offer",
+          "settings": {
+            "text_alignment": "start",
+            "icon_position": "aligned",
+            "icon": "picto-truck",
+            "icon_width": 24,
+            "title": "Free UK Next Day Delivery",
+            "content": "<p>Place your order before <strong>4pm</strong> and receive your <strong>Rechargeable Invisible Hearing Aids tomorrow</strong>!</p>",
+            "background": "#eaf2ed",
+            "text_color": "#00a341"
+          }
+        },
+        "offer_FTWbdw": {
+          "type": "offer",
+          "settings": {
+            "text_alignment": "start",
+            "icon_position": "aligned",
+            "icon": "picto-coupon",
+            "icon_width": 24,
+            "title": "Try Risk Free For 60 Days",
+            "content": "<p><strong>Not 100% satisfied? </strong>We offer a 60 day Money Back Guarantee!</p>",
+            "background": "#a6e7f9",
+            "text_color": "#000000"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "block",
+            "color_mode": "color",
+            "size_chart_page": ""
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "",
+            "atc_button_text_color": "",
+            "payment_button_background": "",
+            "payment_button_text_color": ""
+          }
+        },
+        "b06f748b-9091-406a-8e50-8be58800d3b2": {
+          "type": "collapsible_text",
+          "settings": {
+            "title": "Features & Benefits",
+            "content": "<p>✓ Superior sound quality<br/>✓ Adapts to all ears shapes & sizes<br/>✓ Magnetic charging <br/>✓ Invisible (ultra-discreet)<br/>✓ Travel friendly<br/>✓ Advanced 2025 chipset<br/>✓ Reduces background noise<br/>✓ Enhanced speech understanding <br/>✓ Long battery life <br/>✓ Approved by audiologist <br/>✓ Customisable modes for different environments <br/>✓ Easy to set up & use</p>"
+          }
+        },
+        "collapsible_text_UWHfRQ": {
+          "type": "collapsible_text",
+          "settings": {
+            "title": "What's In The Box?",
+            "content": "<p>Per order of the Rechargeable Hearing Aids you will recieve the following contents:<br/><br/>2x Hearing Aids (Left Ear + Right Ear)<br/>1x Magnetic Charging Case <br/>1x Type-C Charging Cable<br/>14x Multiple Sized Tips <br/></p>"
+          }
+        },
+        "c58aa5ef-d9fc-4dc9-aa21-2284e46445d4": {
+          "type": "collapsible_text",
+          "settings": {
+            "title": "60 Day Trial | Money Back Guarantee",
+            "content": "<p><strong>60-Day Trial</strong><br/>Take the Rechargeable Invisible Hearing Aids (In Ear) for a test drive and determine if it aligns with your needs. If you choose to initiate a return, please retain the original packaging. A complete refund will be processed upon receiving the product, excluding delivery charges.</p><p><strong>1-Year Warranty</strong><br/>Rest assured with the confidence that Solalamp provides a comprehensive one-year Warranty Period. In the event of any product defects, Solalamp will undertake necessary repairs or replacements within this timeframe</p>"
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "judge_me_reviews_preview_badge_wURtex",
+        "rating",
+        "badges",
+        "price",
+        "ca68d09a-060a-4cf0-878a-21223fdab9a4",
+        "payment_terms",
+        "separator",
+        "description",
+        "offer_DNqThd",
+        "offer_FTWbdw",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "b06f748b-9091-406a-8e50-8be58800d3b2",
+        "collapsible_text_UWHfRQ",
+        "c58aa5ef-d9fc-4dc9-aa21-2284e46445d4"
+      ],
+      "settings": {
+        "full_width": false,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "dots",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": false,
+        "max_image_zoom_level": 3,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": ""
+      }
+    },
+    "06e5c4da-10c9-456e-9224-8ab83cbc54ec": {
+      "type": "impact-text",
+      "blocks": {
+        "template--20437165048109__06e5c4da-10c9-456e-9224-8ab83cbc54ec-item-1": {
+          "type": "item",
+          "settings": {
+            "title": "97.4%",
+            "subheading": "Found it simple & easy to use",
+            "content": "",
+            "button_text": "",
+            "button_url": "",
+            "animate_impact_text": true,
+            "animate_impact_text_duration": 3.3
+          }
+        },
+        "428305b1-7fca-427e-93c6-560cdf5b0d16": {
+          "type": "item",
+          "settings": {
+            "title": "40 Hours",
+            "subheading": "Continous Running Time",
+            "content": "",
+            "button_text": "",
+            "button_url": "",
+            "animate_impact_text": true,
+            "animate_impact_text_duration": 3.6
+          }
+        },
+        "83109a64-8eae-4547-af20-e3b0b88c18fd": {
+          "type": "item",
+          "settings": {
+            "title": "99.2%",
+            "subheading": "Approve &  recommend!",
+            "content": "",
+            "button_text": "",
+            "button_url": "",
+            "animate_impact_text": true,
+            "animate_impact_text_duration": 3.4
+          }
+        }
+      },
+      "block_order": [
+        "template--20437165048109__06e5c4da-10c9-456e-9224-8ab83cbc54ec-item-1",
+        "428305b1-7fca-427e-93c6-560cdf5b0d16",
+        "83109a64-8eae-4547-af20-e3b0b88c18fd"
+      ],
+      "settings": {
+        "full_width": true,
+        "stack_mobile": false,
+        "text_alignment": "center",
+        "impact_text_style": "fill",
+        "text_divider": "line",
+        "impact_text_size_ratio": 0.9,
+        "background": "",
+        "background_gradient": "",
+        "heading_text_color": "",
+        "heading_gradient": "",
+        "text_color": "",
+        "button_background": "",
+        "button_text_color": ""
+      }
+    },
+    "5e6ba47d-dbb5-4569-aaac-104d0107eb23": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "template--20437165048109__5e6ba47d-dbb5-4569-aaac-104d0107eb23-subheading-1": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "Subheading"
+          }
+        },
+        "template--20437165048109__5e6ba47d-dbb5-4569-aaac-104d0107eb23-heading-1": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Image with text overlay",
+            "heading_tag": "h1"
+          }
+        },
+        "template--20437165048109__5e6ba47d-dbb5-4569-aaac-104d0107eb23-richtext-1": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "content": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--20437165048109__5e6ba47d-dbb5-4569-aaac-104d0107eb23-subheading-1",
+        "template--20437165048109__5e6ba47d-dbb5-4569-aaac-104d0107eb23-heading-1",
+        "template--20437165048109__5e6ba47d-dbb5-4569-aaac-104d0107eb23-richtext-1"
+      ],
+      "settings": {
+        "full_width": false,
+        "allow_transparent_header": true,
+        "enable_parallax": false,
+        "image_size": "auto",
+        "image": "shopify://shop_images/desktop_edb5421e-b5c1-46cd-915c-7d191be379a3.png",
+        "mobile_image": "shopify://shop_images/mobile.png",
+        "mobile_text_position": "place-self-center text-center",
+        "desktop_text_position": "sm:place-self-center-start sm:text-start",
+        "text_color": "#ffffff",
+        "overlay_color": "#1fc7cf",
+        "overlay_opacity": 0
+      }
+    },
+    "b197fd10-49a7-4777-8ca8-5dcea7c01833": {
+      "type": "feature-chart",
+      "blocks": {
+        "template--20437165048109__b197fd10-49a7-4777-8ca8-5dcea7c01833-headings-1": {
+          "type": "headings",
+          "settings": {
+            "heading_1": "Certifications",
+            "heading_2": "Battery Life & Charging:",
+            "heading_3": "Size & Weight (Singular)",
+            "heading_4": "Frequency Range",
+            "heading_5": "Material",
+            "heading_6": "Maximum Sound Output",
+            "heading_7": "Distortion",
+            "heading_8": "",
+            "heading_9": "",
+            "heading_10": "",
+            "heading_11": "",
+            "heading_12": "",
+            "heading_13": "",
+            "heading_14": "",
+            "heading_15": "",
+            "heading_16": "",
+            "heading_17": "",
+            "heading_18": "",
+            "heading_19": "",
+            "heading_20": ""
+          }
+        },
+        "template--20437165048109__b197fd10-49a7-4777-8ca8-5dcea7c01833-values-1": {
+          "type": "values",
+          "disabled": true,
+          "settings": {
+            "product": "",
+            "value_1": "<p>Yes</p>",
+            "value_2": "<p>Yes</p>",
+            "value_3": "<p>No</p>",
+            "value_4": "<p>No</p>",
+            "value_5": "",
+            "value_6": "",
+            "value_7": "",
+            "value_8": "",
+            "value_9": "",
+            "value_10": "",
+            "value_11": "",
+            "value_12": "",
+            "value_13": "",
+            "value_14": "",
+            "value_15": "",
+            "value_16": "",
+            "value_17": "",
+            "value_18": "",
+            "value_19": "",
+            "value_20": "",
+            "view_button_background": "",
+            "view_button_text_color": ""
+          }
+        },
+        "template--20437165048109__b197fd10-49a7-4777-8ca8-5dcea7c01833-values-2": {
+          "type": "values",
+          "settings": {
+            "product": "",
+            "value_1": "<p><strong>UKCA</strong> Certified, <strong>ISO 13485</strong> Medical Devices Certified, <strong>CE</strong>.</p>",
+            "value_2": "<p><strong>3-hour</strong> charge provides <strong>up to 40 hours </strong>of continuous hearing; charging case fully recharges in <strong>4 hours</strong> (magnetic charging).</p>",
+            "value_3": "<p><strong> 3.6g;</strong> dimensions <strong>14mm</strong> (L) x <strong>22mm</strong> (H)</p>",
+            "value_4": "<p><strong>350-3500Hz</strong></p>",
+            "value_5": "<p>High-Quality, <strong>Skin-Friendly</strong> Plastic</p>",
+            "value_6": "<p><strong>115</strong> dB</p>",
+            "value_7": "",
+            "value_8": "<p><strong>2.7%</strong></p>",
+            "value_9": "",
+            "value_10": "",
+            "value_11": "",
+            "value_12": "",
+            "value_13": "",
+            "value_14": "",
+            "value_15": "",
+            "value_16": "",
+            "value_17": "",
+            "value_18": "",
+            "value_19": "",
+            "value_20": "",
+            "view_button_background": "",
+            "view_button_text_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--20437165048109__b197fd10-49a7-4777-8ca8-5dcea7c01833-headings-1",
+        "template--20437165048109__b197fd10-49a7-4777-8ca8-5dcea7c01833-values-1",
+        "template--20437165048109__b197fd10-49a7-4777-8ca8-5dcea7c01833-values-2"
+      ],
+      "settings": {
+        "full_width": true,
+        "subheading": "Rechargeable Invisible Hearing Aids",
+        "title": "More Information",
+        "content": "",
+        "button_text": "",
+        "button_url": "",
+        "text_position": "start",
+        "max_rows": 7,
+        "view_all_text": "View all",
+        "view_less_text": "View less",
+        "view_product": "View",
+        "viewing_product": "",
+        "show_product_swatch": true,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "chart_background": "",
+        "chart_text_color": "",
+        "chart_true_false_color": ""
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "recommendations_count": 6,
+        "products": [],
+        "full_width": true,
+        "stack_products": true,
+        "show_progress_bar": false,
+        "products_per_row_mobile": "1",
+        "products_per_row_desktop": 3,
+        "subheading": "Want to upgrade>",
+        "title": "With additional features and modes, you can't go wrong!",
+        "content": "",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "product_card_background": "",
+        "product_card_text_color": ""
+      }
+    },
+    "image_with_text_overlay_Wf76Kd": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "subheading_Gwm3ji": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "Subheading"
+          }
+        },
+        "heading_gGN9JT": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Image with text overlay",
+            "heading_tag": "h1"
+          }
+        },
+        "richtext_mmT7DN": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "content": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_Gwm3ji",
+        "heading_gGN9JT",
+        "richtext_mmT7DN"
+      ],
+      "settings": {
+        "full_width": false,
+        "allow_transparent_header": true,
+        "enable_parallax": false,
+        "image_size": "auto",
+        "image": "shopify://shop_images/Sola_Lamp_Web_Banner_1_Compressed_1.jpg",
+        "mobile_text_position": "place-self-center text-center",
+        "desktop_text_position": "sm:place-self-center-start sm:text-start",
+        "text_color": "#ffffff",
+        "overlay_color": "#1fc7cf",
+        "overlay_opacity": 0
+      }
+    },
+    "9050619e-ea14-407d-a353-dc19bcf7460a": {
+      "type": "scrolling-text",
+      "settings": {
+        "full_width": true,
+        "text": "#HEAR-CLEARER",
+        "text_size": "medium",
+        "text_style": "fill",
+        "scrolling_mode": "auto",
+        "scrolling_speed": 10,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "text_gradient": ""
+      }
+    },
+    "1743691306249eded6": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_fdkid9": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_fdkid9"
+      ],
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, #FFC266 0%, #FFA31A 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    },
+    "1691703966b7fef728": {
+      "type": "apps",
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, #FFC266 0%, #FFA31A 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    },
+    "4ec4cd38-a6e3-4034-8fe8-e700ac85b453": {
+      "type": "images-with-text-scrolling",
+      "blocks": {
+        "template--20437165048109__4ec4cd38-a6e3-4034-8fe8-e700ac85b453-item-1": {
+          "type": "item",
+          "settings": {
+            "icon": "none",
+            "icon_width": 48,
+            "title": "Heading 1",
+            "content": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>"
+          }
+        },
+        "template--20437165048109__4ec4cd38-a6e3-4034-8fe8-e700ac85b453-item-2": {
+          "type": "item",
+          "settings": {
+            "icon": "none",
+            "icon_width": 48,
+            "title": "Heading 2",
+            "content": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--20437165048109__4ec4cd38-a6e3-4034-8fe8-e700ac85b453-item-1",
+        "template--20437165048109__4ec4cd38-a6e3-4034-8fe8-e700ac85b453-item-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "stack_on_mobile": false,
+        "show_counter": true,
+        "desktop_image_effect": "reveal",
+        "image_position": "end",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "06e5c4da-10c9-456e-9224-8ab83cbc54ec",
+    "5e6ba47d-dbb5-4569-aaac-104d0107eb23",
+    "b197fd10-49a7-4777-8ca8-5dcea7c01833",
+    "related-products",
+    "image_with_text_overlay_Wf76Kd",
+    "9050619e-ea14-407d-a353-dc19bcf7460a",
+    "1743691306249eded6",
+    "1691703966b7fef728",
+    "4ec4cd38-a6e3-4034-8fe8-e700ac85b453"
+  ]
+}

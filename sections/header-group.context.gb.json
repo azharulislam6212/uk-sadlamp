@@ -1,0 +1,36 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "header-group.json",
+  "context": {
+    "market": "gb"
+  },
+  "sections": {
+    "announcement-bar": {
+      "settings": {
+        "enable_sticky": false,
+        "background": "#8dbab2",
+        "background_gradient": "",
+        "text_color": "#ffffff"
+      },
+      "blocks": {
+        "187e6ebe-8c7e-411c-aa43-8e1c98dea1f2": {
+          "disabled": false,
+          "settings": {
+            "text": "OUR BIGGEST SALE + FREE UK NEXT DAY DELIVERY!"
+          }
+        }
+      },
+      "block_order": [
+        "187e6ebe-8c7e-411c-aa43-8e1c98dea1f2"
+      ]
+    }
+  }
+}

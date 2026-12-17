@@ -1,0 +1,185 @@
+<section id="testimonial" style="background-color:{{ section.settings.bg_color }};">
+      <div class="contain">
+          <div class="content">
+              {% if section.settings.heading != blank %}
+                <h2 class="heading">{{ section.settings.heading }}</h2>
+              {% endif %}
+              {% if section.settings.trustpilot != blank %}
+              <div class="trustpilot">	
+                  <img src="{{ section.settings.trustpilot | img_url: 'master' }}" alt="">
+                  <span>{% if section.settings.rating != blank %}{{ section.settings.rating }} out of 5{% endif %} {% if section.settings.total_count != blank %}based on {{ section.settings.total_count}} reviews{% endif %}</span>
+              </div>
+            {% endif %}
+          </div>
+          <div id="slick-testimonial" class="slick-carousel slick-slider">
+              {%- for block in section.blocks -%}
+              <div class="item">
+                  <div class="reviewBlk">
+                     {% if block.settings.enable_reviews %}
+                      <div class="head">
+                          <div class="stars">
+                            {% if block.settings.avg_review_star == '1' %}
+                              <!-- <i class="fas fa-star"></i> -->
+                                <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                                <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                                <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                                <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                                <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              {% endif %}
+                  
+                              {% if block.settings.avg_review_star == '2' %}
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              {% endif %}
+                  
+                              {% if block.settings.avg_review_star == '3' %}
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              {% endif %}
+                  
+                              {% if block.settings.avg_review_star == '4' %}
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              {% endif %}
+                  
+                              {% if block.settings.avg_review_star == '5' %}
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                            {% endif %}
+                          </div>
+                          {% if block.settings.review_rating != blank %}
+                            <span>{{ block.settings.review_rating }}/5.0</span>
+                          {% endif %}
+                      </div>
+                      {% endif %}
+                      {% if block.settings.content != blank %}
+                      <div class="txt">
+                          <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/comma.png?v=1692815343" alt="">
+                          <p>{{ block.settings.content }}</p>
+                      </div>
+                     {% endif %}`
+                      <div class="foot">
+                          {% if block.settings.review_name != blank %}
+                            <strong>{{ block.settings.review_name }}</strong>
+                          {% endif %}
+                          {% if block.settings.review_time != blank %}
+                           <span>{{ block.settings.review_time }}</span>
+                          {% endif %}
+                      </div>
+                  </div>
+              </div>
+              {%- endfor -%}
+          </div>
+          <div class="btn_blk">
+              <button type="button" class="prev_btn"><img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/arrow_right.png?v=1692816030" alt="">Previous</button>
+              <button type="button" class="next_btn">Next<img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/arrow_left.png?v=1692816029" alt=""></button>
+          </div>
+      </div>
+  </section>
+	<!-- testimonial -->
+
+
+{% schema %}
+{
+  "name": "Custom Testimonials",
+    "settings": [
+        {
+          "type": "color",
+          "id": "bg_color",
+          "label": "Select Background Color"
+        },
+        {
+          "type": "image_picker",
+          "id": "trustpilot",
+          "label": "Upload Trustpilot Image"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading"
+        },
+        {
+          "type": "checkbox",
+          "id": "enable_total_review",
+          "label": "Show/Hide Overall Review",
+          "default": true
+         },
+         {
+          "type": "text",
+          "id": "rating",
+          "label": "Rating"
+         },
+         {
+          "type": "text",
+          "id": "total_count",
+          "label": "Total Review"
+         }
+    ],
+   "blocks":[
+        {
+        "type":"Testimonial",
+        "name":"Add Testimonial",
+        "settings":
+          [
+              {
+                "type": "checkbox",
+                "id": "enable_reviews",
+                "label": "Show or hide reviews",
+                "default": true
+              },
+              {
+                "type": "select",
+                "id": "avg_review_star",
+                "options": [
+                    { "value": "1", "label": "1 Star"},
+                    { "value": "2", "label": "2 Stars"},
+                    { "value": "3", "label": "3 stars"},
+                    { "value": "4", "label": "4 Stars"},
+                    { "value": "5", "label": "5 stars"}
+                ],
+                "label": "Select AverageRviewe Rating Stars"
+              },
+              {
+                "type": "text",
+                "id": "review_rating",
+                "label": "Add Total Numbers Of Reviews"
+              },
+              
+              {
+                "type": "textarea",
+                "id": "content",
+                "label": "Add Reviews"
+              },
+              {
+                "type": "text",
+                "id": "review_name",
+                "label": "Reviewer's Name"
+              },
+              {
+                "type": "text",
+                "id": "review_time",
+                "label": "Review Time"
+              }
+          ]
+        }
+    ],
+    "presets": [
+      {
+      "name": "Custom Testimonials",
+      "category": "Custom Sections"
+      }
+    ]
+}
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

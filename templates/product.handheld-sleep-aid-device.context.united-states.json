@@ -1,0 +1,34 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.handheld-sleep-aid-device.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "d8edf81f-98eb-4212-8baf-07b91878cb6d": {
+          "settings": {
+            "title": "Free USA Delivery",
+            "content": "<p>Place your order before 4pm and receive your Handheld Sleep Aid Device <strong>5-10 working days!</strong></p>"
+          }
+        }
+      }
+    },
+    "62ae130d-a035-4f6f-82ef-be0c3a6e63a4": {
+      "settings": {
+        "subtitle": "Why Solalamp is #1 in the USA!"
+      },
+      "blocks": {}
+    }
+  }
+}

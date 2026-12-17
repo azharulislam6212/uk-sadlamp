@@ -1,0 +1,44 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.hearing-aids-in-the-ear.json",
+  "context": {
+    "market": "ireland-🏆"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "offer_DNqThd": {
+          "settings": {
+            "title": "Free Express Ireland Delivery",
+            "content": "<p>Place your order before <strong>4pm</strong> and receive your <strong>Rechargeable Invisible Hearing Aids </strong>within 3 working days!</p>"
+          }
+        },
+        "offer_FTWbdw": {
+          "settings": {
+            "title": "Try For 60 Days Risk-Free",
+            "content": "<p><strong>Not 100% satisfied?</strong>We offer a 60 day Money Back Guarantee!</p>"
+          }
+        }
+      }
+    },
+    "b197fd10-49a7-4777-8ca8-5dcea7c01833": {
+      "settings": {},
+      "blocks": {
+        "template--20437165048109__b197fd10-49a7-4777-8ca8-5dcea7c01833-values-2": {
+          "settings": {
+            "value_1": "<p>Certified, <strong>ISO 13485</strong> Medical Devices Certified, <strong>CE</strong>.</p>"
+          }
+        }
+      }
+    }
+  }
+}

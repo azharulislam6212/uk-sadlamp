@@ -1,0 +1,49 @@
+{%- comment -%}
+  Cookie / privacy consent bar (Impact). Required by overlay-group.json.
+{%- endcomment -%}
+
+<privacy-bar class="privacy-bar" hidden>
+  <div class="privacy-bar__inner relative">
+    <button type="button" class="privacy-bar__close tap-area" data-action="close" aria-label="{{ 'general.accessibility.close' | t | escape }}">
+      {%- render 'icon' with 'close' -%}
+    </button>
+
+    <div class="v-stack gap-4">
+      {%- if section.settings.privacy_bar_title != blank -%}
+        <p class="h6">{{ section.settings.privacy_bar_title | escape }}</p>
+      {%- endif -%}
+
+      {%- if section.settings.privacy_bar_content != blank -%}
+        <div class="prose text-sm">
+          {{ section.settings.privacy_bar_content }}
+        </div>
+      {%- endif -%}
+
+      <div class="h-stack gap-2.5 wrap">
+        <button type="button" class="button" data-action="accept">Accept</button>
+        <button type="button" class="button button--outline" data-action="decline">Decline</button>
+      </div>
+    </div>
+  </div>
+</privacy-bar>
+
+{% schema %}
+{
+  "name": "Privacy banner",
+  "class": "shopify-section--privacy-banner",
+  "settings": [
+    {
+      "type": "text",
+      "id": "privacy_bar_title",
+      "label": "Heading",
+      "default": "Cookie policy"
+    },
+    {
+      "type": "richtext",
+      "id": "privacy_bar_content",
+      "label": "Content",
+      "default": "<p>We use cookies and similar technologies to provide the best experience on our website. Refer to our Privacy Policy for more information.</p>"
+    }
+  ]
+}
+{% endschema %}

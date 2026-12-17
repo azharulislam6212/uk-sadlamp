@@ -1,0 +1,35 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.sad-lamp-pro-final.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "d8edf81f-98eb-4212-8baf-07b91878cb6d": {
+          "settings": {
+            "title": "Free USA Delivery",
+            "content": "<p>Place your order before 4pm and receive your Light Therapy Lamp <strong>5-10 working days!</strong></p>"
+          }
+        }
+      }
+    },
+    "62ae130d-a035-4f6f-82ef-be0c3a6e63a4": {
+      "settings": {
+        "subtitle": "Why Solalamp is #1 in the USA!",
+        "list_items": "<p>10,000 LUX Brightness</p>\t\t\t<p>40+ Lifestyle Benefits</p>\t\t\t<p>Under $40?</p>\t\t\t\t\t<p>Customisable Colours &amp; Brightness Modes</p>\n<p>Lightweight &amp; Portable</p>\n<p>Stimulates Natural Daylight (UV-Free)</p>\n<p>Easy To Use</p>\n<p>3 Year Warranty</p>\n<p>UV Free Light</p>\n<p>Energy Efficient</p>"
+      },
+      "blocks": {}
+    }
+  }
+}

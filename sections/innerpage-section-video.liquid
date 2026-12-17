@@ -1,0 +1,108 @@
+{% if section.settings.enable_section %}
+
+<section id="watch">
+  <div class="contain">
+    <div class="inside">
+      <div class="vidBlk" style="background-image: url('{{ section.settings.video_poster | img_url: 'master' }}');">
+        <button type="button" class="playBtn"><img src="{{ section.settings.play_icon | img_url: 'master' }}" alt=""></button>
+      </div>
+    </div>
+  </div>
+  <div class="video_popup">
+    <div class="crossBtn"></div>
+    <div class="tableDv">
+      <div class="tableCell">
+        <div class="contain">
+          <div class="_inner">
+            <div class="video_blk">
+              <iframe class="youtube-video" width="560" height="315" src="" data-src="https://www.youtube.com/embed/{{ section.settings.video_url | split: "v=" | last }}"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+{% endif %}
+
+
+{% schema %}
+{
+  "name": "Custom Video",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "enable_section",
+      "label": "Enable Video Section",
+      "default": true
+    },
+  	{
+    "type": "image_picker",
+    "id": "video_poster",
+    "label": "Upload Video Poster"
+    },
+	{
+    "type": "image_picker",
+    "id": "play_icon",
+    "label": "Upload Play Icon"
+    },
+    {
+    "id": "video_url",
+    "type": "video_url",
+    "label": "Video URL",
+    "accept": ["youtube"],
+    "default": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+    "placeholder": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+    }
+
+  ],
+  
+  "presets": [
+    {
+      "name": "Custom Video",
+      "category": "Custom Sections"
+    }
+  ]
+}
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

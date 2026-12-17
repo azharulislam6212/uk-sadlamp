@@ -1,0 +1,131 @@
+<section id="benefits" style="background-image: url('{{ section.settings.background | img_url:'' }}');">
+        {% if section.settings.mask_2 != blank %}
+		<img src="{{ section.settings.mask_1 | img_url:'' }}" alt="">
+        {% endif %}
+		<div class="contain">
+			<div class="content">
+                {% if section.settings.heading != blank %}
+                  <h2 class="heading">{{ section.settings.heading }}</h2>
+                {% endif %}
+                {% if section.settings.description != blank %}
+                  {{ section.settings.description }}
+                {% endif %}
+				{% if section.settings.btn_text != blank %}
+                <a href="{{ section.settings.btn_link }}" class="btn btn_orange">{{ section.settings.btn_text }}</a>
+              {% endif %}
+			</div>
+			<div class="wrapper">
+                {% if section.settings.product_img != blank %}
+				<div class="image"><img src="{{ section.settings.product_img | img_url:'' }}" alt=""></div>
+                {% endif %}
+				<div class="flexRow">
+                    {% for block in section.blocks %}
+					<div class="col">
+						<div class="inner">
+							<div class="ico"><img src="{{ block.settings.blk_icon | img_url:'' }}" alt=""></div>
+							<div class="txt">
+								<h5>{{ block.settings.blk_title }}</h5>
+								{{ block.settings.blk_desc }}
+							</div>
+						</div>
+					</div>
+                   {% endfor %}
+				</div>
+			</div>
+		</div>
+		{% if section.settings.mask_2 != blank %}
+		<img src="{{ section.settings.mask_2 | img_url:'' }}" alt="">
+        {% endif %}
+	</section>
+
+
+
+
+
+
+{% schema %}
+  {
+    "name": "Health & Benefits",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "background",
+        "label": "Upload Image"
+      },
+      {
+        "type": "text",
+        "id": "heading",
+        "label": "Heading"
+      },
+      {
+        "type": "richtext",
+        "id": "description",
+        "label": "Description"
+      },
+      {
+        "type": "text",
+        "id": "btn_text",
+        "label": "Add Button Text"
+      },
+      {
+        "type": "url",
+        "id": "btn_link",
+        "label": "Add Button link"
+      },
+      {
+        "type": "image_picker",
+        "id": "product_img",
+        "label": "Upload Main Product Image"
+      },
+      {
+        "type": "image_picker",
+        "id": "mask_1",
+        "label": "Upload Mask Image"
+      },
+       {
+        "type": "image_picker",
+        "id": "mask_2",
+        "label": "Upload Mask Image"
+      }
+    ],
+     "blocks":[
+      {
+      "type":"Product",
+      "name":"Benefit Block",
+      "settings":
+        [
+          {
+            "type": "image_picker",
+            "id": "blk_icon",
+            "label": "Select Icon"
+          },
+          {
+            "type": "text",
+            "id": "blk_title",
+            "label": "Add Block Heading"
+          },
+          {
+            "type": "richtext",
+            "id": "blk_desc",
+            "label": "Add Block description"
+          }
+        ]
+      }
+    ],
+"presets": [
+    {
+      "name": "Health & Benefits",
+      "category": "Custom Sections"
+    }
+]
+  }
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}
+
+
+

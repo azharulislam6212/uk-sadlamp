@@ -1,0 +1,76 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.over-the-counter-hearing.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "offer_DNqThd": {
+          "settings": {
+            "title": "Free USA Delivery",
+            "content": "<p>Place your order before <strong>4pm</strong> and receive your <strong>Rechargeable Invisible Hearing Aids 5-10 working days!</strong></p>"
+          }
+        },
+        "b06f748b-9091-406a-8e50-8be58800d3b2": {
+          "settings": {
+            "content": "<p>✓ Superior sound quality<br/>✓ Adapts to all ears shapes & sizes<br/>✓ Magnetic charging <br/>✓ Invisible (ultra-discreet)<br/>✓ Travel friendly<br/>✓ Advanced 2025 chipset<br/>✓ Reduces background noise<br/>✓ Enhanced speech understanding <br/>✓ Long battery life <br/>✓ Customizable modes for different environments <br/>✓ Easy to set up & use</p>"
+          }
+        },
+        "collapsible_text_UWHfRQ": {
+          "settings": {
+            "content": "<p>2x Hearing Aids (Left Ear + Right Ear)<br/>1x Magnetic Charging Case <br/>1x Type-C Charging Cable<br/>14x Multiple Sized Tips <br/></p>"
+          }
+        },
+        "c58aa5ef-d9fc-4dc9-aa21-2284e46445d4": {
+          "settings": {
+            "content": "<p><strong>60-Day Trial<br/></strong>Take the Over The Counter Hearing Aids for a test drive and determine if it aligns with your needs. If you choose to initiate a return, please retain the original packaging. A complete refund will be processed upon receiving the product, excluding delivery charges. <span style=\"text-decoration:underline\">All returns are subject to Sola Lamp </span><a href=\"https://sola-lamp.com/policies/refund-policy\"><span style=\"text-decoration:underline\">Return and Refund Policy</span></a><span style=\"text-decoration:underline\">. </span></p><p><strong>1-Year Warranty</strong><br/>Rest assured with the confidence that <span style=\"text-decoration:underline\">Sola Lamp</span> provides a comprehensive one-year Warranty Period <span style=\"text-decoration:underline\">(</span><a href=\"https://sola-lamp.com/pages/warranty\"><span style=\"text-decoration:underline\">Terms and Conditions Apply</span></a><span style=\"text-decoration:underline\">)</span>. In the event of any product defects, Solalamp will undertake necessary repairs or replacements within this timeframe</p>"
+          }
+        }
+      }
+    },
+    "06e5c4da-10c9-456e-9224-8ab83cbc54ec": {
+      "settings": {},
+      "blocks": {
+        "template--20437165048109__06e5c4da-10c9-456e-9224-8ab83cbc54ec-item-1": {
+          "settings": {
+            "subheading": "Found it effective and easy to use. "
+          }
+        },
+        "428305b1-7fca-427e-93c6-560cdf5b0d16": {
+          "settings": {
+            "subheading": "Continous Running Time.",
+            "title": "72 Hours"
+          }
+        }
+      }
+    },
+    "b197fd10-49a7-4777-8ca8-5dcea7c01833": {
+      "settings": {
+        "subheading": "Over The Counter Hearing Aids"
+      },
+      "blocks": {
+        "template--20437165048109__b197fd10-49a7-4777-8ca8-5dcea7c01833-headings-1": {
+          "settings": {
+            "heading_1": ""
+          }
+        },
+        "template--20437165048109__b197fd10-49a7-4777-8ca8-5dcea7c01833-values-2": {
+          "settings": {
+            "value_2": "<p><strong>3-hour</strong> charge provides <strong>up to 72 hours </strong>of continuous hearing; charging case fully recharges in <strong>4 hours</strong> (magnetic charging).</p>"
+          }
+        }
+      }
+    }
+  }
+}

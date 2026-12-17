@@ -1,0 +1,67 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.smart-weighing-scale.json",
+  "context": {
+    "market": "ireland-🏆"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "d8edf81f-98eb-4212-8baf-07b91878cb6d": {
+          "settings": {
+            "title": "Free Ireland-Wide Delivery (Tracked & Signed)",
+            "content": "<p>Place your order before 4pm and receive your Smart Body Composition Weighing Scale within 3 days!</p>"
+          }
+        }
+      }
+    },
+    "62ae130d-a035-4f6f-82ef-be0c3a6e63a4": {
+      "settings": {
+        "subtitle": "Why Solalamp is #1 in the IRELAND!"
+      },
+      "blocks": {}
+    },
+    "9050619e-ea14-407d-a353-dc19bcf7460a": {
+      "settings": {
+        "text": "#Track-Every-Metric"
+      },
+      "blocks": {}
+    },
+    "5e6ba47d-dbb5-4569-aaac-104d0107eb23": {
+      "settings": {
+        "image": "shopify://shop_images/Review_Desktop.png",
+        "mobile_image": "shopify://shop_images/Review_Mobile.png"
+      },
+      "blocks": {}
+    },
+    "06e5c4da-10c9-456e-9224-8ab83cbc54ec": {
+      "settings": {},
+      "blocks": {
+        "template--20437165048109__06e5c4da-10c9-456e-9224-8ab83cbc54ec-item-1": {
+          "settings": {
+            "subheading": "Felt more health aware"
+          }
+        },
+        "428305b1-7fca-427e-93c6-560cdf5b0d16": {
+          "settings": {
+            "subheading": "Hit fitness targets faster"
+          }
+        },
+        "83109a64-8eae-4547-af20-e3b0b88c18fd": {
+          "settings": {
+            "subheading": "Trained more regularly"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "index.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "9e48dba4-7db9-41ba-8489-236d2341a660": {
+      "settings": {
+        "tag_text": "USA's #1 Leading Light Therapy Lamp",
+        "old_price": "$99.99",
+        "new_price": "$39.99",
+        "clearpay_text": ""
+      },
+      "blocks": {}
+    },
+    "0b4df734-89ab-457b-9589-26af92236886": {
+      "settings": {},
+      "blocks": {
+        "062942e0-9cfc-4ee0-a8a4-bba9cc261236": {
+          "settings": {
+            "text": "Free USA Delivery"
+          }
+        }
+      }
+    },
+    "c73e37a3-3c67-4408-8191-cb3f78d042fe": {
+      "settings": {},
+      "blocks": {
+        "bd12e97b-c32d-4bc3-8852-4a8c42aa9f0b": {
+          "settings": {
+            "old_price": "$79.99",
+            "new_price": "$39.99"
+          }
+        },
+        "product_TQzpgp": {
+          "settings": {
+            "old_price": "$169.99",
+            "new_price": "$84.99"
+          }
+        },
+        "product_rNUiqc": {
+          "settings": {
+            "old_price": "$119.99",
+            "new_price": "$59.99"
+          }
+        }
+      }
+    },
+    "9909869c-8ceb-4c61-aeca-c5bfa49ecdbd": {
+      "settings": {
+        "klarna_text": "",
+        "klarna_icon": null
+      },
+      "blocks": {}
+    },
+    "7ddac770-0374-4a3d-b290-633acf897ddd": {
+      "settings": {
+        "list_items": "<p>10,000 LUX Light</p>\t\t\t<p>40+ Health &amp; Physical Benefits</p>\t\t\t<p>Under $40?</p>\t\t\t\t\t<p>Customisable colours and brightness modes</p>\n<p>Lightweight &amp; portable</p>\n<p>Source of Vitamin D</p>\n<p>User Friendly</p>\n<p>3 Year Warranty</p>\n<p>UV Free Light</p>\n<p>Energy Efficient</p>"
+      },
+      "blocks": {}
+    }
+  }
+}

@@ -1,0 +1,43 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "footer-group.json",
+  "context": {
+    "market": "ireland-🏆"
+  },
+  "sections": {
+    "footer": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {
+        "119c46f3-7ecc-4895-b197-65355df7ee90": {
+          "settings": {
+            "email": "help@solalamp.ie"
+          }
+        }
+      }
+    },
+    "footer-ie": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {
+        "links": {
+          "settings": {
+            "menu": "legal-policies"
+          }
+        }
+      }
+    }
+  },
+  "order": [
+    "footer-ie",
+    "footer"
+  ]
+}

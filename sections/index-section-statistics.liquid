@@ -1,0 +1,144 @@
+<section id="figures">
+  <div class="inside" style="background-image: url('{{ section.settings.background | img_url: 'master' }}');">
+      <div class="contain">
+        {% if section.settings.title != blank %}
+           <h2 class="heading" style="color: {{ section.settings.title_color }} ;">{{ section.settings.title }}</h2>
+        {% endif %}
+      </div>
+  </div>
+  <div class="contain">
+      <div class="wrapper">
+         {% for block in section.blocks %}
+          <div class="col">
+              <div class="inner" style="background-image: url('{{ block.settings.blk_bg | img_url: 'master' }}');">
+                  {% if block.settings.count != blank %}
+                  <div class="num"><span class="start">{{ block.settings.count }}</span>%</div>
+                  {% endif %}
+                  <div class="txt">
+                    {% if block.settings.blk_text != blank %}
+                      <h5 style="color: {{ block.settings.blk_color }};">{{ block.settings.blk_text }}</h5>
+                    {% endif %}
+                  </div>
+              </div>
+          </div>
+        {% endfor %}
+
+      </div>
+      {% if section.settings.enable_klarna_blk %}
+      <a href="{{ section.settings.klarna_link }}" class="klarna_blk" style="background: {{ section.settings.klarna_bg }};">
+        <div class="klarna-blk-inner">
+          {% if section.settings.klarna_text != blank %}
+            <span style="color: {{ section.settings.klarna_color }};">{{ section.settings.klarna_text }}</span>
+          {% endif %}
+          {% if section.settings.klarna_icon != blank %}
+          <img src="{{ section.settings.klarna_icon | img_url: 'master' }}" alt="">
+         {% endif %}
+        </div>
+        <div class="btn-blk">
+          <button href="" class="btn btn_orange">Buy Now</button>
+        </div>
+      </a>
+      {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Statistics",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "background",
+      "label": "Select background Image"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Add Title"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Title Color"
+    },
+    {
+      "type": "header",
+      "content": "Klarna Data",
+      "info": "Add the information of klarna payment method"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_klarna_blk",
+      "label": "Show or hide Klarna Block",
+      "default": true
+    },
+    {
+      "type": "url",
+      "id": "klarna_link",
+      "label": "Add Block url linlk"
+    },
+    {
+      "type": "color",
+      "id": "klarna_bg",
+      "label": "Add Block Background Color"
+    },
+    {
+      "type": "color",
+      "id": "klarna_color",
+      "label": "Title Color"
+    },
+    {
+      "type": "text",
+      "id": "klarna_text",
+      "label": "Add Klarna text"
+    },
+    {
+      "type": "image_picker",
+      "id": "klarna_icon",
+      "label": "Select background Image"
+    }
+  ],
+  "blocks":[
+      {
+      "type":"Product",
+      "name":"Statistics Block",
+      "settings":
+        [
+          {
+            "type": "image_picker",
+            "id": "blk_bg",
+            "label": "Select background Image"
+          },
+          {
+            "type": "color",
+            "id": "blk_color",
+            "label": "Data Block Text Color"
+          },
+          {
+            "type": "text",
+            "id": "count",
+            "label": "Data Count"
+          },
+          {
+            "type": "text",
+            "id": "blk_text",
+            "label": "Data Block Text"
+          }
+        ]
+      }
+    ],
+  "presets": [
+    {
+      "name": "Statistics",
+      "category": "Custom Sections"
+    }
+  ]
+}
+{% endschema %}
+
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

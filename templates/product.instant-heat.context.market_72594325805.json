@@ -1,0 +1,33 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.instant-heat.json",
+  "context": {
+    "market": "ireland-🏆"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "d8edf81f-98eb-4212-8baf-07b91878cb6d": {
+          "settings": {
+            "title": "Free Express Ireland Delivery",
+            "content": "<p>Place your order before 4pm and receive your Plug In Heater within 3 working days!</p>"
+          }
+        },
+        "c58aa5ef-d9fc-4dc9-aa21-2284e46445d4": {
+          "settings": {
+            "content": "<p><strong>Voltage/Frequency:</strong> 230V / 50Hz.</p><p><strong>Power:</strong> 500W for efficient heating.</p><p><strong>Power Setting:</strong> Single-level control.</p><p><strong>Heating Element:</strong> PTC resistor for fast heat.</p><p><strong>Thermostat:</strong> Adjustable from 15°C to 32°C.</p><p><strong>Timer:</strong> 0 to 12-hour auto shut-off.</p><p><strong>Overheat Protection:</strong> Prevents overheating.</p><p><strong>Mounting:</strong> Plugs directly into socket.</p><p><strong>No Swivel:</strong> Fixed heat direction, ensuring even distribution</p><p><strong>Housing:</strong> Durable metal and plastic.</p><p><strong>IRELAND Plug:</strong> Ready for IRELAND outlets.</p><p><strong>Lightweight:</strong>  470g.<strong><br/></strong></p>"
+          }
+        }
+      }
+    }
+  }
+}

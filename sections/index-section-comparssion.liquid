@@ -1,0 +1,227 @@
+<section id="compare">
+  <div class="contain">
+      <div class="content">
+          {% if section.settings.subtitle != blank %}
+              <h5>{{ section.settings.subtitle }}</h5>
+           {% endif %}
+           {% if section.settings.title != blank %}
+              <h2 class="heading">{{ section.settings.title }}</h2>
+           {% endif %}
+      </div>
+      <div class="flexRow">
+          <div class="col col1">
+             {% if section.settings.list_items != blank %}
+             <div class="text">
+                  {{ section.settings.list_items }}
+            </div>
+            {% endif %}
+          </div>
+          <div class="col col2">
+              <div class="wrapper">
+                {% for block in section.blocks %}
+                  <div class="inner">
+                      <div class="icon"><img src="{{ block.settings.blk_img | img_url: 'master' }}" alt=""></div>
+                      {% if block.settings.blk_title != blank %}
+                        <h6 style="color: {{ block.settings.blk_color }};">{{ block.settings.blk_title }}</h6>
+                      {% endif %}
+                      <div class="check">
+                        {% if block.settings.include_feat_1 %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/check.png?v=1690670438" alt="">
+                        {% else %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/close.png?v=1690670437" alt="" />
+                        {% endif %}
+                      </div>
+                      <div class="check">
+                        {% if block.settings.include_feat_2 %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/check.png?v=1690670438" alt="">
+                        {% else %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/close.png?v=1690670437" alt="" />
+                        {% endif %}
+                      </div>
+                      <div class="check">
+                        {% if block.settings.include_feat_3 %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/check.png?v=1690670438" alt="">
+                        {% else %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/close.png?v=1690670437" alt="" />
+                        {% endif %}
+                      </div>
+                      <div class="check">
+                        {% if block.settings.include_feat_4 %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/check.png?v=1690670438" alt="">
+                        {% else %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/close.png?v=1690670437" alt="" />
+                        {% endif %}
+                      </div>
+                      <div class="check">
+                        {% if block.settings.include_feat_5 %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/check.png?v=1690670438" alt="">
+                        {% else %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/close.png?v=1690670437" alt="" />
+                        {% endif %}
+                      </div>
+                      <div class="check">
+                        {% if block.settings.include_feat_6 %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/check.png?v=1690670438" alt="">
+                        {% else %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/close.png?v=1690670437" alt="" />
+                        {% endif %}
+                      </div>
+                      <div class="check">
+                        {% if block.settings.include_feat_7 %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/check.png?v=1690670438" alt="">
+                        {% else %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/close.png?v=1690670437" alt="" />
+                        {% endif %}
+                      </div>
+                      <div class="check">
+                        {% if block.settings.include_feat_8 %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/check.png?v=1690670438" alt="">
+                        {% else %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/close.png?v=1690670437" alt="" />
+                        {% endif %}
+                      </div>
+                      <div class="check">
+                        {% if block.settings.include_feat_9 %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/check.png?v=1690670438" alt="">
+                        {% else %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/close.png?v=1690670437" alt="" />
+                        {% endif %}
+                      </div>
+                      <div class="check">
+                        {% if block.settings.include_feat_10 %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/check.png?v=1690670438" alt="">
+                        {% else %}
+                          <img src="https://cdn.shopify.com/s/files/1/0779/5546/5524/files/close.png?v=1690670437" alt="" />
+                        {% endif %}
+                      </div>
+                      {% if block.settings.btn_text != blank %}
+                        <a href="{{ block.settings.btn_url }}" class="btn btn_orange">{{ block.settings.btn_text }}</a>
+                      {% endif %}
+                  </div>
+                {% endfor %}
+              </div>
+          </div>
+      </div>
+  </div>
+</section>
+
+{% schema %}
+  {
+    "name": "Comparison",
+    "settings": [
+      {
+        "type": "text",
+        "id": "subtitle",
+        "label": "Add Subitle"
+      },
+      {
+        "type": "text",
+        "id": "title",
+        "label": "Add Title"
+      },
+      {
+      "type": "header",
+      "content": "Add Comparison List Items"
+      },
+      {
+        "id": "list_items",
+        "type": "html",
+        "label": "Add Description",
+        "default": "<p>Consectetur adipiscing elit</p>"
+      }
+    ],
+    "blocks": [
+          {
+          "type": "compare-blk",
+          "name": "Compare Block",
+          "settings": [
+              {
+                "type": "image_picker",
+                "id": "blk_img",
+                "label": "Select Image"
+              },
+              {
+                "type": "text",
+                "id": "blk_title",
+                "label": "Add Title"
+              },
+              {
+                "type": "checkbox",
+                "id": "include_feat_1",
+                "label": "Include 10,000 lux Light",
+                "default": true
+              },
+              {
+                "type": "checkbox",
+                "id": "include_feat_2",
+                "label": "Include 40+ Benefits",
+                "default": true
+              },
+              {
+                "type": "checkbox",
+                "id": "include_feat_3",
+                "label": "Include Under £60",
+                "default": true
+              },
+              {
+                "type": "checkbox",
+                "id": "include_feat_4",
+                "label": "Include Customisable colours and brightness",
+                "default": true
+              },
+              {
+                "type": "checkbox",
+                "id": "include_feat_5",
+                "label": "Include Lightweight & portable",
+                "default": true
+              },
+              {
+                "type": "checkbox",
+                "id": "include_feat_6",
+                "label": "Include Source of Vitamin D",
+                "default": true
+              },
+              {
+                "type": "checkbox",
+                "id": "include_feat_7",
+                "label": "Include User Friendly",
+                "default": true
+              },
+              {
+                "type": "checkbox",
+                "id": "include_feat_8",
+                "label": "Include Feature 8",
+                "default": true
+              },
+              {
+                "type": "checkbox",
+                "id": "include_feat_9",
+                "label": "Include Feature 9",
+                "default": true
+              },
+              {
+                "type": "checkbox",
+                "id": "include_feat_10",
+                "label": "Include Feature 10",
+                "default": true
+              },
+              {
+                "type": "text",
+                "id": "btn_text",
+                "label": "Add Button Text"
+              },
+              {
+                "type": "url",
+                "id": "btn_url",
+                "label": "Add Button link"
+              }
+          ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Comparison"
+      }
+    ]
+  }
+{% endschema %}

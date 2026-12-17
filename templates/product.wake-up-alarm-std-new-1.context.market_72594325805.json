@@ -1,0 +1,33 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.wake-up-alarm-std-new-1.json",
+  "context": {
+    "market": "ireland-🏆"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "d8edf81f-98eb-4212-8baf-07b91878cb6d": {
+          "settings": {
+            "title": "Free Ireland-Wide Delivery (Tracked & Signed)",
+            "content": "<p>Place your order before 4pm and receive your SAD Therapy Lamp within 3 days!</p>"
+          }
+        },
+        "a94b7be2-bd72-4fcf-a5a4-6f1d5c571ffd": {
+          "settings": {
+            "content": "<p><strong>Not 100% satisfied? </strong>We offer a 60 day Money Back Guarantee</p>"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,157 @@
+<section id="banner">
+  <div class="contain">
+      <div class="content">
+           {% if section.settings.tag_text != blank %}
+            <span class="tag" style="background-color:{{ section.settings.tag_bg_color }}; color: {{ section.settings.tag_color }} ;">{{ section.settings.tag_text }}</span>
+          {% endif %}
+          
+          {% if section.settings.title != blank %}
+            <h1 style="color: {{ section.settings.title_color }} ;">{{ section.settings.title }}</h1>
+          {% endif %}
+
+        
+          <div class="price_blk">
+             {% if section.settings.new_price  != blank %}	
+              <div class="pro-price" style="color: {{ section.settings.new_price_color }};">
+                 {% if section.settings.old_price != blank %}	
+                  <del style="color: {{ section.settings.old_price_color }} ;">{{ section.settings.old_price }}</del>
+                   {% endif %}
+                  <span>{{ section.settings.new_price }}</span>
+              </div>
+              {% endif %}
+              {% if section.settings.btn_text != blank %}
+                <a href="{{ section.settings.btn_link }}" class="btn btn_orange">{{ section.settings.btn_text }}</a>
+              {% endif %}
+          </div>
+          {% if section.settings.clearpay_img != blank %}
+          <div class="clear_pay"> {% if section.settings.clearpay_text != blank %}<span>{{ section.settings.clearpay_text }}</span>{% endif %}<img src="{{ section.settings.clearpay_img | img_url: 'master' }}" alt=""></div>
+            {% endif %}
+          <hr>
+
+          {% if section.settings.product_image != blank %}
+            <div class="image mobile-banner">
+                <img src="{{ section.settings.product_image | img_url: 'master' }}" alt="">
+                {% if section.settings.sale_caption != blank %}
+                <div class="badge" style="background-image: url('https://cdn.shopify.com/s/files/1/0714/6376/4269/files/badge.png?v=1692732230');"><span>{{ section.settings.sale_caption }}</span> Off</div>
+                {% endif %}
+            </div>
+          {% endif %}
+          {% if section.settings.list_items != blank %}
+          <ul class="list">
+              {{ section.settings.list_items }}
+          </ul>
+        {% endif %}
+      </div>
+  </div>
+ {% if section.settings.product_image != blank %}
+  <div class="image desktop-banner">
+      <img src="{{ section.settings.product_image | img_url: 'master' }}" alt="">
+      {% if section.settings.sale_caption != blank %}
+      <div class="badge" style="background-image: url('https://cdn.shopify.com/s/files/1/0714/6376/4269/files/badge.png?v=1692732230');"><span>{{ section.settings.sale_caption }}</span> Off</div>
+      {% endif %}
+  </div>
+ {% endif %}
+</section>
+
+
+{% schema %}
+{
+ "name": "Custom Banner",
+  "settings": [
+    {
+      "type": "text",
+      "id": "tag_text",
+      "label": "Add Tag Text"
+    },
+    {
+      "type": "color",
+      "id": "tag_bg_color",
+      "label": "Choose Tag Background Color"
+    },
+    {
+      "type": "color",
+      "id": "tag_color",
+      "label": "Chosse Tag Text Color"
+    },
+
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Add Title"
+    },
+    {
+      "type": "color",
+      "id": "title_color",
+      "label": "Chosse Title Background Color"
+    },
+    {
+      "type": "text",
+      "id": "old_price",
+      "label": "Add Old Price"
+    },
+    {
+      "type": "color",
+      "id": "old_price_color",
+      "label": "Select Old Price Color"
+    },
+    {
+      "type": "text",
+      "id": "new_price",
+      "label": "Add New Price"
+    },
+    {
+      "type": "color",
+      "id": "new_price_color",
+      "label": "Add New Price Color"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Add Button Text"
+    },
+    {
+      "type": "url",
+      "id": "btn_link",
+      "label": "Add Button link"
+    },
+    {
+      "type": "text",
+      "id": "clearpay_text",
+      "label": "Add ClearPay Text"
+    },
+    {
+      "type": "image_picker",
+      "id": "clearpay_img",
+      "label": "Upload Clear Pay Image"
+    },
+    {
+      "type": "html",
+      "id": "list_items",
+      "label": "Add List items"
+    },
+    {
+      "type": "image_picker",
+      "id": "product_image",
+      "label": "Upload Product Image"
+    },
+    {
+      "type": "text",
+      "id": "sale_caption",
+      "label": "Add Sale Caption"
+    }
+  ],
+  
+  "presets": [
+    {
+      "name": "Custom Banner",
+      "category": "Custom Sections"
+    }
+  ]
+}
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

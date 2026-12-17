@@ -1,0 +1,38 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "index.json",
+  "context": {
+    "market": "gb"
+  },
+  "sections": {
+    "9e48dba4-7db9-41ba-8489-236d2341a660": {
+      "settings": {
+        "old_price": "£99.99",
+        "new_price": "£39.99",
+        "clearpay_text": "or 3 interest-free payments of £13.33",
+        "sale_caption": "60%"
+      },
+      "blocks": {}
+    },
+    "c73e37a3-3c67-4408-8191-cb3f78d042fe": {
+      "settings": {},
+      "blocks": {
+        "bd12e97b-c32d-4bc3-8852-4a8c42aa9f0b": {
+          "settings": {
+            "review_count": "8603",
+            "old_price": "£99.99",
+            "new_price": "£39.99"
+          }
+        }
+      }
+    }
+  }
+}

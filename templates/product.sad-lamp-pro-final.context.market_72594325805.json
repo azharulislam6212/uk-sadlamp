@@ -1,0 +1,68 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.sad-lamp-pro-final.json",
+  "context": {
+    "market": "ireland-🏆"
+  },
+  "sections": {
+    "main": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {
+        "d8edf81f-98eb-4212-8baf-07b91878cb6d": {
+          "settings": {
+            "title": "Free Ireland-Wide Delivery (Tracked & Signed)",
+            "content": "<p>Place your order before 4pm and receive your SAD Therapy Lamp within 3 days!</p>"
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "judge_me_reviews_preview_badge_qATn7M",
+        "badges",
+        "price",
+        "rating",
+        "payment_terms",
+        "separator",
+        "description",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "d8edf81f-98eb-4212-8baf-07b91878cb6d",
+        "a94b7be2-bd72-4fcf-a5a4-6f1d5c571ffd",
+        "b06f748b-9091-406a-8e50-8be58800d3b2",
+        "c58aa5ef-d9fc-4dc9-aa21-2284e46445d4"
+      ]
+    },
+    "62ae130d-a035-4f6f-82ef-be0c3a6e63a4": {
+      "disabled": false,
+      "settings": {
+        "subtitle": "Why Solalamp is #1",
+        "list_items": "<p>10,000 LUX Light</p>\t\t\t<p>40+ Health &amp; Physical Benefits</p>\t\t\t<p>Under €90.00</p>\t\t\t\t\t<p>Customisable colours and brightness modes</p>\n<p>Lightweight &amp; portable</p>\n<p>Source of Vitamin D</p>\n<p>User Friendly</p>\n<p>3 Year Warranty</p>\n<p>UV Free Light</p>\n<p>Energy Efficient</p>"
+      },
+      "blocks": {}
+    }
+  },
+  "order": [
+    "main",
+    "06e5c4da-10c9-456e-9224-8ab83cbc54ec",
+    "5e6ba47d-dbb5-4569-aaac-104d0107eb23",
+    "62ae130d-a035-4f6f-82ef-be0c3a6e63a4",
+    "c3cfc614-5451-4523-8936-2ecce6abd771",
+    "b197fd10-49a7-4777-8ca8-5dcea7c01833",
+    "related-products",
+    "3209cc57-f7cf-4864-9a85-65b2b0306b4a",
+    "a4ce4123-41e8-4a4a-89ce-25da70d28396",
+    "1691703966b7fef728",
+    "4ec4cd38-a6e3-4034-8fe8-e700ac85b453"
+  ]
+}

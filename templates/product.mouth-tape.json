@@ -1,0 +1,711 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "vendor",
+          "disabled": true,
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "heading_tag": "h2"
+          }
+        },
+        "judge_me_reviews_preview_badge_qATn7M": {
+          "type": "shopify://apps/judge-me-reviews/blocks/preview_badge/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        },
+        "badges": {
+          "type": "badges",
+          "disabled": true,
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "show_taxes_notice": false
+          }
+        },
+        "ca68d09a-060a-4cf0-878a-21223fdab9a4": {
+          "type": "shopify://apps/klarna-on-site-messaging/blocks/app-block/b95936a9-74b6-4a95-8103-6a1b6459c25e",
+          "settings": {
+            "data_key": "credit-promotion-auto-size",
+            "theme": "dark",
+            "topPadding": "0",
+            "bottomPadding": "0",
+            "messagePrefix": ""
+          }
+        },
+        "rating": {
+          "type": "rating",
+          "disabled": true,
+          "settings": {
+            "show_empty": false
+          }
+        },
+        "payment_terms": {
+          "type": "payment_terms",
+          "disabled": true,
+          "settings": {}
+        },
+        "90de2359-251e-4ebd-8d21-4e5a2a8d40ee": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<ul><li><strong>Limited-time deal: 2 for £99.99 | Just add 2 to cart!</strong></li></ul>"
+          }
+        },
+        "separator": {
+          "type": "separator",
+          "disabled": true,
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "collapse_content": false
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "stack_blocks": true,
+            "selector_mode": "block",
+            "color_mode": "color",
+            "size_chart_page": ""
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_payment_button": true,
+            "show_gift_card_recipient": false,
+            "atc_button_background": "",
+            "atc_button_text_color": "",
+            "payment_button_background": "",
+            "payment_button_text_color": ""
+          }
+        },
+        "d8edf81f-98eb-4212-8baf-07b91878cb6d": {
+          "type": "offer",
+          "settings": {
+            "text_alignment": "start",
+            "icon_position": "aligned",
+            "icon": "picto-truck",
+            "icon_width": 24,
+            "title": "Free UK Next Day Delivery",
+            "content": "<p>Place your order before 4pm and receive your Mouth Sleep Tape tomorrow!</p>",
+            "background": "#72b48b",
+            "text_color": "#ffffff"
+          }
+        },
+        "a94b7be2-bd72-4fcf-a5a4-6f1d5c571ffd": {
+          "type": "offer",
+          "settings": {
+            "text_alignment": "start",
+            "icon_position": "aligned",
+            "icon": "picto-like",
+            "icon_width": 24,
+            "title": "Try For 60 Days Risk-Free",
+            "content": "<p><strong>Not 100% satisfied? </strong>We offer a 60 day Money Back Guarantee!</p>",
+            "background": "#57abac",
+            "text_color": "#ffffff"
+          }
+        },
+        "b06f748b-9091-406a-8e50-8be58800d3b2": {
+          "type": "collapsible_text",
+          "settings": {
+            "title": "Benefits of Mouth Tape",
+            "content": "<p><strong>Enjoy better sleep and improved comfort with these thoughtfully designed features:</strong><br/>✓ Encourages natural nasal breathing for healthier sleep<br/>✓ Promotes deeper, uninterrupted rest every night<br/>✓ Breathable mesh design ensures comfort throughout the night<br/>✓ Gentle on lips  no irritation or sticky residue<br/>✓ One size fits all  secure and comfortable for everyone<br/>✓ Easy to remove without tugging or discomfort<br/>✓ Approved by doctors and health professionals<br/>✓ Supports immune health, fresh breath, and reduced jaw tension<br/>✓ Backed by science for safe, non-invasive snoring relief</p>"
+          }
+        },
+        "c58aa5ef-d9fc-4dc9-aa21-2284e46445d4": {
+          "type": "collapsible_text",
+          "settings": {
+            "title": "60 Day Trial | Money Back Guarantee",
+            "content": "<p><strong>60-Day Trial</strong><br/>Take the Mouth Sleep Tape for a test drive and determine if it aligns with your needs. If you choose to initiate a return, please retain the original packaging. A complete refund will be processed upon receiving the product, excluding delivery charges.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "judge_me_reviews_preview_badge_qATn7M",
+        "badges",
+        "price",
+        "ca68d09a-060a-4cf0-878a-21223fdab9a4",
+        "rating",
+        "payment_terms",
+        "90de2359-251e-4ebd-8d21-4e5a2a8d40ee",
+        "separator",
+        "description",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "d8edf81f-98eb-4212-8baf-07b91878cb6d",
+        "a94b7be2-bd72-4fcf-a5a4-6f1d5c571ffd",
+        "b06f748b-9091-406a-8e50-8be58800d3b2",
+        "c58aa5ef-d9fc-4dc9-aa21-2284e46445d4"
+      ],
+      "settings": {
+        "full_width": false,
+        "show_fixed_add_to_cart": true,
+        "desktop_media_width": 55,
+        "desktop_media_layout": "carousel_thumbnails_bottom",
+        "mobile_media_size": "expanded",
+        "mobile_carousel_control": "dots",
+        "enable_video_autoplay": false,
+        "enable_video_looping": true,
+        "enable_image_zoom": false,
+        "max_image_zoom_level": 3,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "input_background": "rgba(0,0,0,0)",
+        "input_text_color": ""
+      }
+    },
+    "06e5c4da-10c9-456e-9224-8ab83cbc54ec": {
+      "type": "impact-text",
+      "blocks": {
+        "template--20437165048109__06e5c4da-10c9-456e-9224-8ab83cbc54ec-item-1": {
+          "type": "item",
+          "settings": {
+            "title": "94.6%",
+            "subheading": "Sleep improved with consistent use.",
+            "content": "",
+            "button_text": "",
+            "button_url": "",
+            "animate_impact_text": true,
+            "animate_impact_text_duration": 3.3
+          }
+        },
+        "428305b1-7fca-427e-93c6-560cdf5b0d16": {
+          "type": "item",
+          "settings": {
+            "title": "10 MINS",
+            "subheading": "To fall asleep with gentle mouth taping.",
+            "content": "",
+            "button_text": "",
+            "button_url": "",
+            "animate_impact_text": true,
+            "animate_impact_text_duration": 3.6
+          }
+        },
+        "83109a64-8eae-4547-af20-e3b0b88c18fd": {
+          "type": "item",
+          "settings": {
+            "title": "97%",
+            "subheading": "Noticed reduced Mouth Breathing",
+            "content": "",
+            "button_text": "",
+            "button_url": "",
+            "animate_impact_text": true,
+            "animate_impact_text_duration": 3.4
+          }
+        }
+      },
+      "block_order": [
+        "template--20437165048109__06e5c4da-10c9-456e-9224-8ab83cbc54ec-item-1",
+        "428305b1-7fca-427e-93c6-560cdf5b0d16",
+        "83109a64-8eae-4547-af20-e3b0b88c18fd"
+      ],
+      "settings": {
+        "full_width": true,
+        "stack_mobile": false,
+        "text_alignment": "center",
+        "impact_text_style": "fill",
+        "text_divider": "line",
+        "impact_text_size_ratio": 0.9,
+        "background": "",
+        "background_gradient": "",
+        "heading_text_color": "",
+        "heading_gradient": "",
+        "text_color": "",
+        "button_background": "",
+        "button_text_color": ""
+      }
+    },
+    "5e6ba47d-dbb5-4569-aaac-104d0107eb23": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "template--20437165048109__5e6ba47d-dbb5-4569-aaac-104d0107eb23-subheading-1": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "Subheading"
+          }
+        },
+        "template--20437165048109__5e6ba47d-dbb5-4569-aaac-104d0107eb23-heading-1": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Image with text overlay",
+            "heading_tag": "h1"
+          }
+        },
+        "template--20437165048109__5e6ba47d-dbb5-4569-aaac-104d0107eb23-richtext-1": {
+          "type": "richtext",
+          "disabled": true,
+          "settings": {
+            "content": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--20437165048109__5e6ba47d-dbb5-4569-aaac-104d0107eb23-subheading-1",
+        "template--20437165048109__5e6ba47d-dbb5-4569-aaac-104d0107eb23-heading-1",
+        "template--20437165048109__5e6ba47d-dbb5-4569-aaac-104d0107eb23-richtext-1"
+      ],
+      "settings": {
+        "full_width": false,
+        "allow_transparent_header": true,
+        "enable_parallax": false,
+        "image_size": "auto",
+        "image": "shopify://shop_images/desktop1_2_-min.png",
+        "mobile_image": "shopify://shop_images/mobile1_2_-min_44ff1ed2-0719-40e9-b205-074fce8645a3.png",
+        "mobile_text_position": "place-self-center text-center",
+        "desktop_text_position": "sm:place-self-center-start sm:text-start",
+        "text_color": "#ffffff",
+        "overlay_color": "#1fc7cf",
+        "overlay_opacity": 0
+      }
+    },
+    "62ae130d-a035-4f6f-82ef-be0c3a6e63a4": {
+      "type": "index-section-comparssion",
+      "blocks": {
+        "a4683788-7b4b-4d87-bc0e-dfca6da4c1d7": {
+          "type": "compare-blk",
+          "settings": {
+            "blk_img": "shopify://shop_images/mockmouthtape-min-removebg-preview.png",
+            "blk_title": "Solalamp",
+            "include_feat_1": true,
+            "include_feat_2": true,
+            "include_feat_3": true,
+            "include_feat_4": true,
+            "include_feat_5": true,
+            "include_feat_6": true,
+            "include_feat_7": true,
+            "include_feat_8": true,
+            "include_feat_9": true,
+            "include_feat_10": true,
+            "btn_text": "",
+            "btn_url": ""
+          }
+        },
+        "092abf48-ed83-4bbe-af01-d9b5baa6f453": {
+          "type": "compare-blk",
+          "settings": {
+            "blk_img": "shopify://shop_images/images__2_-removebg-preview.png",
+            "blk_title": "Other Brands",
+            "include_feat_1": false,
+            "include_feat_2": false,
+            "include_feat_3": false,
+            "include_feat_4": false,
+            "include_feat_5": false,
+            "include_feat_6": false,
+            "include_feat_7": false,
+            "include_feat_8": false,
+            "include_feat_9": false,
+            "include_feat_10": false,
+            "btn_text": "",
+            "btn_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "a4683788-7b4b-4d87-bc0e-dfca6da4c1d7",
+        "092abf48-ed83-4bbe-af01-d9b5baa6f453"
+      ],
+      "settings": {
+        "subtitle": "Why Solalamp is #1 in the UK!",
+        "title": "We've compared our products to the markets!",
+        "list_items": "<p>Lip &amp; Beard Friendly\t</p>\t\t\t<p>Hypoallergenic\t\t</p>\n<p>Backed by science\t</p>\t\t\t\t\t<p>Travel Friendly\t\t</p>\n<p>Odourless\t</p>\n<p>Breathable Mesh Fabric\n\n</p>\n<p>10s Application Time\n\n\t\t</p>\n<p>Pain-Less Removal\n\n\t</p>\n<p>Enhanced Facial Structure\n\n</p>\n<p>Over 96% Success Rate\n\n\t</p>"
+      }
+    },
+    "c3cfc614-5451-4523-8936-2ecce6abd771": {
+      "type": "image-link-blocks",
+      "blocks": {
+        "template--20437165048109__c3cfc614-5451-4523-8936-2ecce6abd771-item-2": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/5_e96387d6-231d-436b-b138-3d269f8f9c75.png",
+            "stretch_image": true,
+            "link_text": "Premium Packaging",
+            "link_url": "",
+            "background": "#000000",
+            "text_color": "#000000",
+            "overlay_color": "#d2d2d2",
+            "overlay_opacity": 29
+          }
+        },
+        "template--20437165048109__c3cfc614-5451-4523-8936-2ecce6abd771-item-4": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/2_cb7f8bb6-f499-4d44-b1ee-6d966c497cc7.png",
+            "stretch_image": true,
+            "link_text": "S.A.D Lamp",
+            "link_url": "",
+            "background": "",
+            "text_color": "#000000",
+            "overlay_color": "#bfbfbf",
+            "overlay_opacity": 31
+          }
+        },
+        "template--20437165048109__c3cfc614-5451-4523-8936-2ecce6abd771-item-3": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/1_b498388f-202c-4bec-93ba-ae40696fa36f.png",
+            "stretch_image": true,
+            "link_text": "Adjustable Stand",
+            "link_url": "",
+            "background": "",
+            "text_color": "#000000",
+            "overlay_color": "#b0b0b0",
+            "overlay_opacity": 30
+          }
+        },
+        "template--20437165048109__c3cfc614-5451-4523-8936-2ecce6abd771-item-1": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/3_5749a63b-7d0d-417b-bd93-ffca0cc31dab.png",
+            "stretch_image": true,
+            "link_text": "USB TO USB-C",
+            "link_url": "",
+            "background": "",
+            "text_color": "#000000",
+            "overlay_color": "#9a9a9a",
+            "overlay_opacity": 30
+          }
+        },
+        "76712566-4b21-46f7-bf6e-d37620e51586": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/4_bde878c9-aad6-4c61-9440-e4b42da843f2.png",
+            "stretch_image": true,
+            "link_text": "Manual Guide",
+            "link_url": "",
+            "background": "#9a9a9a",
+            "text_color": "#000000",
+            "overlay_color": "#9a9a9a",
+            "overlay_opacity": 30
+          }
+        }
+      },
+      "block_order": [
+        "template--20437165048109__c3cfc614-5451-4523-8936-2ecce6abd771-item-2",
+        "template--20437165048109__c3cfc614-5451-4523-8936-2ecce6abd771-item-4",
+        "template--20437165048109__c3cfc614-5451-4523-8936-2ecce6abd771-item-3",
+        "template--20437165048109__c3cfc614-5451-4523-8936-2ecce6abd771-item-1",
+        "76712566-4b21-46f7-bf6e-d37620e51586"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "block_size": "large",
+        "subheading": "",
+        "title": "What's in the box?",
+        "content": "",
+        "link_url": "",
+        "link_text": "",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": ""
+      }
+    },
+    "b197fd10-49a7-4777-8ca8-5dcea7c01833": {
+      "type": "feature-chart",
+      "blocks": {
+        "template--20437165048109__b197fd10-49a7-4777-8ca8-5dcea7c01833-headings-1": {
+          "type": "headings",
+          "settings": {
+            "heading_1": "Certified Material",
+            "heading_2": "Usage Time",
+            "heading_3": "Design",
+            "heading_4": "Fit",
+            "heading_5": "Material",
+            "heading_6": "Material",
+            "heading_7": "Sound Tracks",
+            "heading_8": "",
+            "heading_9": "",
+            "heading_10": "",
+            "heading_11": "",
+            "heading_12": "",
+            "heading_13": "",
+            "heading_14": "",
+            "heading_15": "",
+            "heading_16": "",
+            "heading_17": "",
+            "heading_18": "",
+            "heading_19": "",
+            "heading_20": ""
+          }
+        },
+        "template--20437165048109__b197fd10-49a7-4777-8ca8-5dcea7c01833-values-1": {
+          "type": "values",
+          "disabled": true,
+          "settings": {
+            "product": "",
+            "value_1": "<p>Yes</p>",
+            "value_2": "<p>Yes</p>",
+            "value_3": "<p>No</p>",
+            "value_4": "<p>No</p>",
+            "value_5": "",
+            "value_6": "",
+            "value_7": "",
+            "value_8": "",
+            "value_9": "",
+            "value_10": "",
+            "value_11": "",
+            "value_12": "",
+            "value_13": "",
+            "value_14": "",
+            "value_15": "",
+            "value_16": "",
+            "value_17": "",
+            "value_18": "",
+            "value_19": "",
+            "value_20": "",
+            "view_button_background": "",
+            "view_button_text_color": ""
+          }
+        },
+        "template--20437165048109__b197fd10-49a7-4777-8ca8-5dcea7c01833-values-2": {
+          "type": "values",
+          "settings": {
+            "product": "",
+            "value_1": "<p>Made from skin-safe, hypoallergenic adhesive that’s gentle and non-toxic — safe for daily, prolonged use.</p>",
+            "value_2": "<p>Recommended for overnight use or naps. Apply before bed and remove in the morning for best results.</p>",
+            "value_3": "<p>Flexible, ergonomic design contours to your lips and stays in place without discomfort.</p>",
+            "value_4": "<p>Comfortably fits all mouth shapes and sizes without pulling skin or causing irritation.</p>",
+            "value_5": "<p>Soft, breathable non-woven fabric with medical-grade adhesive — latex-free and easy on sensitive skin.</p>",
+            "value_6": "",
+            "value_7": "",
+            "value_8": "",
+            "value_9": "",
+            "value_10": "",
+            "value_11": "",
+            "value_12": "",
+            "value_13": "",
+            "value_14": "",
+            "value_15": "",
+            "value_16": "",
+            "value_17": "",
+            "value_18": "",
+            "value_19": "",
+            "value_20": "",
+            "view_button_background": "",
+            "view_button_text_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--20437165048109__b197fd10-49a7-4777-8ca8-5dcea7c01833-headings-1",
+        "template--20437165048109__b197fd10-49a7-4777-8ca8-5dcea7c01833-values-1",
+        "template--20437165048109__b197fd10-49a7-4777-8ca8-5dcea7c01833-values-2"
+      ],
+      "settings": {
+        "full_width": true,
+        "subheading": "Mouth Tape",
+        "title": "More information",
+        "content": "",
+        "button_text": "",
+        "button_url": "",
+        "text_position": "start",
+        "max_rows": 7,
+        "view_all_text": "View all",
+        "view_less_text": "View less",
+        "view_product": "View",
+        "viewing_product": "",
+        "show_product_swatch": true,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "chart_background": "",
+        "chart_text_color": "",
+        "chart_true_false_color": ""
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "recommendations_count": 6,
+        "products": [],
+        "full_width": true,
+        "stack_products": true,
+        "show_progress_bar": false,
+        "products_per_row_mobile": "1",
+        "products_per_row_desktop": 3,
+        "subheading": "Want to upgrade>",
+        "title": "With additional features and modes, you can't go wrong!",
+        "content": "",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "product_card_background": "",
+        "product_card_text_color": ""
+      }
+    },
+    "9050619e-ea14-407d-a353-dc19bcf7460a": {
+      "type": "scrolling-text",
+      "settings": {
+        "full_width": true,
+        "text": "#Upgrade Your Sleep One Strip at a Time.",
+        "text_size": "medium",
+        "text_style": "fill",
+        "scrolling_mode": "auto",
+        "scrolling_speed": 10,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "text_gradient": ""
+      }
+    },
+    "3209cc57-f7cf-4864-9a85-65b2b0306b4a": {
+      "type": "innerpage-section-video",
+      "disabled": true,
+      "settings": {
+        "enable_section": true,
+        "video_poster": "shopify://shop_images/WHAT_IS_S.A.D_1.png",
+        "play_icon": "shopify://shop_images/play_icon_02_075131da-69e5-4b1f-a356-5f948bcdb91e.png",
+        "video_url": "https://www.youtube.com/watch?v=p5jMUHf2q4c"
+      }
+    },
+    "a4ce4123-41e8-4a4a-89ce-25da70d28396": {
+      "type": "video",
+      "blocks": {
+        "template--20437165048109__a4ce4123-41e8-4a4a-89ce-25da70d28396-play-1": {
+          "type": "play",
+          "settings": {}
+        },
+        "template--20437165048109__a4ce4123-41e8-4a4a-89ce-25da70d28396-heading-1": {
+          "type": "heading",
+          "settings": {
+            "text": "Video",
+            "heading_tag": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "template--20437165048109__a4ce4123-41e8-4a4a-89ce-25da70d28396-play-1",
+        "template--20437165048109__a4ce4123-41e8-4a4a-89ce-25da70d28396-heading-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "allow_transparent_header": false,
+        "autoplay": false,
+        "video_size": "auto",
+        "external_video_url": "https://www.youtube.com/watch?v=p5jMUHf2q4c",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "1691703966b7fef728": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_GjgyfU": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_GjgyfU"
+      ],
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": false,
+        "remove_horizontal_spacing": false,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "enable_review_integration": true,
+        "review_header_gradient": "linear-gradient(135deg, #FFC266 0%, #FFA31A 100%)",
+        "review_header_text_color": "#000000",
+        "review_button_background": "#000000",
+        "review_button_text_color": "#ffffff"
+      }
+    },
+    "4ec4cd38-a6e3-4034-8fe8-e700ac85b453": {
+      "type": "images-with-text-scrolling",
+      "blocks": {
+        "template--20437165048109__4ec4cd38-a6e3-4034-8fe8-e700ac85b453-item-1": {
+          "type": "item",
+          "settings": {
+            "icon": "none",
+            "icon_width": 48,
+            "title": "Heading 1",
+            "content": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>"
+          }
+        },
+        "template--20437165048109__4ec4cd38-a6e3-4034-8fe8-e700ac85b453-item-2": {
+          "type": "item",
+          "settings": {
+            "icon": "none",
+            "icon_width": 48,
+            "title": "Heading 2",
+            "content": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--20437165048109__4ec4cd38-a6e3-4034-8fe8-e700ac85b453-item-1",
+        "template--20437165048109__4ec4cd38-a6e3-4034-8fe8-e700ac85b453-item-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "stack_on_mobile": false,
+        "show_counter": true,
+        "desktop_image_effect": "reveal",
+        "image_position": "end",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "06e5c4da-10c9-456e-9224-8ab83cbc54ec",
+    "5e6ba47d-dbb5-4569-aaac-104d0107eb23",
+    "62ae130d-a035-4f6f-82ef-be0c3a6e63a4",
+    "c3cfc614-5451-4523-8936-2ecce6abd771",
+    "b197fd10-49a7-4777-8ca8-5dcea7c01833",
+    "related-products",
+    "9050619e-ea14-407d-a353-dc19bcf7460a",
+    "3209cc57-f7cf-4864-9a85-65b2b0306b4a",
+    "a4ce4123-41e8-4a4a-89ce-25da70d28396",
+    "1691703966b7fef728",
+    "4ec4cd38-a6e3-4034-8fe8-e700ac85b453"
+  ]
+}

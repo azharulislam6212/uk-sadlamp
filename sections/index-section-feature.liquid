@@ -1,0 +1,309 @@
+<section id="features">
+		<div class="contain">
+			<div id="slick-features" class="slick-carousel slick-slider">
+                 {% for block in section.blocks %}
+				<div class="item">
+                    {% if block.settings.product_thumbnail != blank %}
+					<div class="icon">
+						<img src="{{ block.settings.product_thumbnail | img_url:'' }}" alt="">
+					</div>
+                    {% endif %}
+				</div>
+                {% endfor %}
+			</div>
+		</div>
+		<div class="wrapper" style="background-image: url('{{ section.settings.background | img_url:'' }}');">
+			<div id="slick-features-content" class="slick-carousel slick-slider">
+              {% for block in section.blocks %}
+				<div class="item">
+					<div class="insider">
+						<div class="content">
+                            {% if block.settings.product_title  != blank %}
+							<h2 class="heading">{{ block.settings.product_title }}</h2>
+                            {% endif %}
+                
+                            {% if block.settings.product_caption != blank %}
+							<div class="subhead">{{ block.settings.product_caption }}</div>
+							 {% endif %}
+                
+                            {% if block.settings.btn_text != blank %}
+                              <a href="{{ block.settings.btn_link }}" class="btn btn_orange">{{ block.settings.btn_text }}</a>
+                            {% endif %}
+						</div>
+                        {% if block.settings.product_image != blank %}
+						<div class="image"><img src="{{ block.settings.product_image | img_url:'' }}" alt=""></div>
+                        {% endif %}
+					</div>
+					<div class="rower">
+						<div class="column">
+							<div class="inner">
+								<div class="ico"><img src="{{ block.settings.feat_icon_1 | img_url:'' }}" alt=""></div>
+								<div class="txt">
+									<h4>{{ block.settings.feat_title_1 }}</h4>
+									{{ block.settings.feat_desc_1 }}
+								</div>
+								<div class="fig">
+									<img src="{{ block.settings.feat_img_1 | img_url:'' }}" alt="">
+								</div>
+							</div>
+						</div>
+						<div class="column">
+							<div class="inner">
+								<div class="ico"><img src="{{ block.settings.feat_icon_2 | img_url:'' }}" alt=""></div>
+								<div class="txt">
+									<h4>{{ block.settings.feat_title_2 }}</h4>
+									{{ block.settings.feat_desc_2 }}
+								</div>
+								<div class="fig">
+									<img src="{{ block.settings.feat_img_2 | img_url:'' }}" alt="">
+								</div>
+							</div>
+						</div>
+						<div class="column">
+							<div class="inner">
+								<div class="ico"><img src="{{ block.settings.feat_icon_3 | img_url:'' }}" alt=""></div>
+								<div class="txt">
+									<h4>{{ block.settings.feat_title_3 }}</h4>
+									{{ block.settings.feat_desc_3 }}
+								</div>
+								<div class="fig">
+									<img src="{{ block.settings.feat_img_3 | img_url:'' }}" alt="">
+								</div>
+							</div>
+						</div>
+						<div class="column">
+							<div class="inner">
+								<div class="ico"><img src="{{ block.settings.feat_icon_4 | img_url:'' }}" alt=""></div>
+								<div class="txt">
+									<h4>{{ block.settings.feat_title_4 }}</h4>
+									{{ block.settings.feat_desc_4 }}
+								</div>
+								<div class="fig">
+									<img src="{{ block.settings.feat_img_4 | img_url:'' }}" alt="">
+								</div>
+							</div>
+						</div>
+						<div class="column">
+							<div class="inner">
+								<div class="ico"><img src="{{ block.settings.feat_icon_5 | img_url:'' }}" alt=""></div>
+								<div class="txt">
+									<h4>{{ block.settings.feat_title_5 }}</h4>
+									{{ block.settings.feat_desc_5 }}
+								</div>
+								<div class="fig">
+									<img src="{{ block.settings.feat_img_5 | img_url:'' }}" alt="">
+								</div>
+							</div>
+						</div>
+						<div class="column">
+							<div class="inner">
+								<div class="ico"><img src="{{ block.settings.feat_icon_6 | img_url:'' }}" alt=""></div>
+								<div class="txt">
+									<h4>{{ block.settings.feat_title_6 }}</h4>
+									{{ block.settings.feat_desc_6 }}
+								</div>
+								<div class="fig">
+									<img src="{{ block.settings.feat_img_6 | img_url:'' }}" alt="">
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+              {% endfor %}
+			</div>
+		</div>
+	</section>
+	<!-- features -->
+
+
+{% schema %}
+  {
+    "name": "Product Features",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "background",
+        "label": "Upload Image"
+      }
+    ],
+     "blocks":[
+      {
+      "type":"Product",
+      "name":"Feature Block",
+      "settings":
+        [
+          {
+            "type": "image_picker",
+            "id": "product_image",
+            "label": "Select Product Image"
+          },
+          {
+            "type": "image_picker",
+            "id": "product_thumbnail",
+            "label": "Select Product thumbnail"
+          },
+          {
+            "type": "text",
+            "id": "product_title",
+            "label": "Add Product title"
+          },
+          {
+            "type": "text",
+            "id": "product_caption",
+            "label": "Add Product Thumbnail"
+          },
+          {
+            "type": "text",
+            "id": "btn_text",
+            "label": "Add Button Text"
+          },
+          {
+            "type": "url",
+            "id": "btn_link",
+            "label": "Add Button link"
+          },
+          {
+            "type": "header",
+            "content": "Feature Data",
+            "info": "Add Fature Details"
+          },
+          {
+            "type": "image_picker",
+            "id": "feat_icon_1",
+            "label": "Select Feature Icon"
+          },
+          {
+            "type": "image_picker",
+            "id": "feat_img_1",
+            "label": "Select Feature Image"
+          },
+          {
+            "type": "text",
+            "id": "feat_title_1",
+            "label": "Add Feature title"
+          },
+          {
+            "type": "richtext",
+            "id": "feat_desc_1",
+            "label": "Add Feature Description"
+          },
+          {
+            "type": "image_picker",
+            "id": "feat_icon_2",
+            "label": "Select Feature Icon"
+          },
+          {
+            "type": "image_picker",
+            "id": "feat_img_2",
+            "label": "Select Feature Image"
+          },
+          {
+            "type": "text",
+            "id": "feat_title_2",
+            "label": "Add Feature title"
+          },
+          {
+            "type": "richtext",
+            "id": "feat_desc_2",
+            "label": "Add Feature Description"
+          },
+          {
+            "type": "image_picker",
+            "id": "feat_icon_3",
+            "label": "Select Feature Icon"
+          },
+          {
+            "type": "image_picker",
+            "id": "feat_img_3",
+            "label": "Select Feature Image"
+          },
+          {
+            "type": "text",
+            "id": "feat_title_3",
+            "label": "Add Feature title"
+          },
+          {
+            "type": "richtext",
+            "id": "feat_desc_3",
+            "label": "Add Feature Description"
+          },
+          {
+            "type": "image_picker",
+            "id": "feat_icon_4",
+            "label": "Select Feature Icon"
+          },
+          {
+            "type": "image_picker",
+            "id": "feat_img_4",
+            "label": "Select Feature Image"
+          },
+          {
+            "type": "text",
+            "id": "feat_title_4",
+            "label": "Add Feature title"
+          },
+          {
+            "type": "richtext",
+            "id": "feat_desc_4",
+            "label": "Add Feature Description"
+          },
+          {
+            "type": "image_picker",
+            "id": "feat_icon_5",
+            "label": "Select Feature Icon"
+          },
+          {
+            "type": "image_picker",
+            "id": "feat_img_5",
+            "label": "Select Feature Image"
+          },
+          {
+            "type": "text",
+            "id": "feat_title_5",
+            "label": "Add Feature title"
+          },
+          {
+            "type": "richtext",
+            "id": "feat_desc_5",
+            "label": "Add Feature Description"
+          },
+          {
+            "type": "image_picker",
+            "id": "feat_icon_6",
+            "label": "Select Feature Icon"
+          },
+          {
+            "type": "image_picker",
+            "id": "feat_img_6",
+            "label": "Select Feature Image"
+          },
+          {
+            "type": "text",
+            "id": "feat_title_6",
+            "label": "Add Feature title"
+          },
+          {
+            "type": "richtext",
+            "id": "feat_desc_6",
+            "label": "Add Feature Description"
+          }
+        ]
+      }
+    ],
+"presets": [
+    {
+      "name": "Product Features",
+      "category": "Custom Sections"
+    }
+]
+  }
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}
+
+
+

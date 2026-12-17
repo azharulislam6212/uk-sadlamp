@@ -1,0 +1,665 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "9e48dba4-7db9-41ba-8489-236d2341a660": {
+      "type": "index-section-banner",
+      "settings": {
+        "tag_text": "UK's #1 Leading Light Therapy Lamp",
+        "tag_bg_color": "#2bbceb",
+        "tag_color": "#ffffff",
+        "title": "Light Therapy Lamp Pro",
+        "title_color": "#000000",
+        "old_price": "£79.99",
+        "old_price_color": "#fd0000",
+        "new_price": "£39.99",
+        "new_price_color": "#ff0000",
+        "btn_text": "Order Now",
+        "btn_link": "shopify://products/sad-therapy-lamp-pro-best-seller",
+        "clearpay_text": "or 3 interest-free payments of £13.33 with",
+        "clearpay_img": "shopify://shop_images/klarna.png",
+        "list_items": "<li>Boost your energy and focus</li>\n<li>Supports your body clock while travelling</li>\t\t\t\t\t<li>Start your day brighter\n</li>\t\t\t\t\t<li>Simulates natural daylight (UV-free)\n</li>\t\t\t\t<li>Uplifts your mood naturally\n</li>\t\t\t\t<li>Encourages a balanced sleep-wake rhythm\n</li>\t\t\t\t\t<li>40+ lifestyle and wellbeing benefits</li>",
+        "product_image": "shopify://shop_images/Untitled_1334_x_1101px_2.png",
+        "sale_caption": "50%"
+      }
+    },
+    "0b4df734-89ab-457b-9589-26af92236886": {
+      "type": "index-section-static-features",
+      "blocks": {
+        "062942e0-9cfc-4ee0-a8a4-bba9cc261236": {
+          "type": "feat_block",
+          "settings": {
+            "icon": "shopify://shop_images/icon_delivery.png",
+            "text": "Free UK Next Day<br>Delivery"
+          }
+        },
+        "4093fc44-505c-4c6a-bd63-c8cb4041fe23": {
+          "type": "feat_block",
+          "settings": {
+            "icon": "shopify://shop_images/icon_safe.png",
+            "text": "40+ Everyday Benefits"
+          }
+        },
+        "8623a4bd-0681-47ff-9faf-2ad25b424dab": {
+          "type": "feat_block",
+          "settings": {
+            "icon": "shopify://shop_images/icon_certified.png",
+            "text": "Approved By 100,000+ Customers"
+          }
+        },
+        "066c54ec-7cba-41a5-a3e3-6d67c00d1e7b": {
+          "type": "feat_block",
+          "settings": {
+            "icon": "shopify://shop_images/icon_uv_protect.png",
+            "text": "Certified & Tested"
+          }
+        }
+      },
+      "block_order": [
+        "062942e0-9cfc-4ee0-a8a4-bba9cc261236",
+        "4093fc44-505c-4c6a-bd63-c8cb4041fe23",
+        "8623a4bd-0681-47ff-9faf-2ad25b424dab",
+        "066c54ec-7cba-41a5-a3e3-6d67c00d1e7b"
+      ],
+      "settings": {
+        "bg_color": ""
+      }
+    },
+    "c73e37a3-3c67-4408-8191-cb3f78d042fe": {
+      "type": "index-section-custom-collection",
+      "blocks": {
+        "bd12e97b-c32d-4bc3-8852-4a8c42aa9f0b": {
+          "type": "Product",
+          "settings": {
+            "product": "sad-therapy-lamp-pro-best-seller",
+            "tag": "",
+            "img": "shopify://shop_images/Group_228.png",
+            "heading": "Light Therapy Lamp Pro!",
+            "enable_reviews": true,
+            "avg_review_star": "5",
+            "review_count": "12390",
+            "old_price": "£79.99",
+            "new_price": "£39.99",
+            "btn_text": "Order Now",
+            "btn_url": "shopify://products/sad-therapy-lamp-pro-best-seller",
+            "list_items": "<li>10+ White Noise Soundtracks</li>\t\t\t\t\t\t\t\t<li>40+ lifestyle and wellbeing benefits</li><li>UV-free daylight simulation</li>\t\t\t\t\t\t\t\t<li>Supports mood during darker months</li>\t\t\t\t\t\t\t\t<li>10 adjustable dimming modes</li>"
+          }
+        },
+        "product_TQzpgp": {
+          "type": "Product",
+          "settings": {
+            "product": "smart-wake-up-sunrise-alarm-clock-pro",
+            "tag": "",
+            "img": "shopify://shop_images/Untitled_design_-_2024-10-26T171607.984.png",
+            "heading": "Smart Wake Up Alarm Clock Pro",
+            "enable_reviews": true,
+            "avg_review_star": "5",
+            "review_count": "734",
+            "old_price": "£159.99",
+            "new_price": "£79.99",
+            "btn_text": "Order Now",
+            "btn_url": "shopify://products/smart-wake-up-sunrise-alarm-clock-pro",
+            "list_items": "<li>Rated #1 Alarm Clock Worldwide</li>\t\t\t\t\t\t\t\t<li>25+ Health &amp; Physical Benefits</li>\t\t\t\t\t\t\t\t<li>Smart Home &amp; App Compatible</li>\t\t\t\t\t\t\t\t<li>Wake Up Naturally To Sunlight</li>\t\t\t\t\t\t\t\t<li>Unique Modern Design For All Rooms</li>"
+          }
+        },
+        "product_rNUiqc": {
+          "type": "Product",
+          "settings": {
+            "product": "wake-up-alarm-sunrise-clock",
+            "tag": "",
+            "img": "shopify://shop_images/Untitled_design_-_2024-10-26T172537.776.png",
+            "heading": "Wake Up Alarm Clock",
+            "enable_reviews": true,
+            "avg_review_star": "5",
+            "review_count": "4854",
+            "old_price": "£99.99",
+            "new_price": "£49.99",
+            "btn_text": "Order Now",
+            "btn_url": "shopify://products/wake-up-alarm-sunrise-clock",
+            "list_items": "<li>Wake Up Naturally To Sunlight</li>\t\t\t\t\t\t\t\t<li>10 Ambient Light Modes</li><li>Dual Alarm Clock System</li>\t\t\t\t\t\t\t\t<li>FM Radio Connectivity</li>\t\t\t\t\t\t\t\t<li>8 White Noise Soundtracks</li>"
+          }
+        },
+        "product_w3FHV4": {
+          "type": "Product",
+          "disabled": true,
+          "settings": {
+            "product": "",
+            "tag": "",
+            "heading": "",
+            "enable_reviews": true,
+            "avg_review_star": "1",
+            "review_count": "",
+            "old_price": "",
+            "new_price": "",
+            "btn_text": "",
+            "btn_url": "",
+            "list_items": ""
+          }
+        },
+        "a4eabbdb-5fec-4f68-8f11-cab35f66acd9": {
+          "type": "Product",
+          "disabled": true,
+          "settings": {
+            "product": "sad-therapy-lamp",
+            "tag": "",
+            "img": "shopify://shop_images/Untitled_design_100.png",
+            "heading": "Sad Lamp Lite",
+            "enable_reviews": true,
+            "avg_review_star": "5",
+            "review_count": "7668",
+            "old_price": "£75",
+            "new_price": "£44.99",
+            "btn_text": "Order Now",
+            "btn_url": "shopify://products/sad-therapy-lamp",
+            "list_items": "<li>30+ Health &amp; Physical Benefits</li>\t\t\t\t\t\t\t\t<li>UV-Free Therapy Light</li>\t\t\t\t\t\t\t\t<li>Replicates Sunlight</li>\t\t\t\t\t\t\t\t<li>Up to 10,000 LUX</li>\n<li>Lightweight, Portable &amp; Minimalist Design\n</li>"
+          }
+        }
+      },
+      "block_order": [
+        "bd12e97b-c32d-4bc3-8852-4a8c42aa9f0b",
+        "product_TQzpgp",
+        "product_rNUiqc",
+        "product_w3FHV4",
+        "a4eabbdb-5fec-4f68-8f11-cab35f66acd9"
+      ],
+      "settings": {
+        "heading": ""
+      }
+    },
+    "436e5a46-9200-4e3f-81a4-6ac7bc372f87": {
+      "type": "Index-section-benefits",
+      "blocks": {
+        "b17a359b-4737-498a-8f9c-369772dab11a": {
+          "type": "Product",
+          "settings": {
+            "blk_icon": "shopify://shop_images/icon_anxious.png",
+            "blk_title": "Brightens low-light days",
+            "blk_desc": ""
+          }
+        },
+        "ea262381-366d-469d-b436-eba77181d154": {
+          "type": "Product",
+          "settings": {
+            "blk_icon": "shopify://shop_images/icon_happy.png",
+            "blk_title": "Helps you feel energised",
+            "blk_desc": ""
+          }
+        },
+        "9201acd1-caee-41c1-ae9e-21b101ac98c1": {
+          "type": "Product",
+          "settings": {
+            "blk_icon": "shopify://shop_images/icon_uv_protect.png",
+            "blk_title": "Supports a healthy sleep rhythm",
+            "blk_desc": ""
+          }
+        },
+        "5dbb7c47-3a84-4a12-9832-643fb127776e": {
+          "type": "Product",
+          "settings": {
+            "blk_icon": "shopify://shop_images/icon_mind.png",
+            "blk_title": "Aids daily focus",
+            "blk_desc": ""
+          }
+        },
+        "cd5d87e0-7918-4085-a815-924084498d19": {
+          "type": "Product",
+          "settings": {
+            "blk_icon": "shopify://shop_images/icon_sleep_night.png",
+            "blk_title": "Encourages restful evenings",
+            "blk_desc": ""
+          }
+        },
+        "7cef1fa4-d8ff-4858-83a4-0e23f632bc1e": {
+          "type": "Product",
+          "settings": {
+            "blk_icon": "shopify://shop_images/icon_energy_bulb.png",
+            "blk_title": "Enhances daily glow",
+            "blk_desc": ""
+          }
+        },
+        "56025933-f9a2-41e4-8903-a264f2994ff0": {
+          "type": "Product",
+          "settings": {
+            "blk_icon": "shopify://shop_images/2.png",
+            "blk_title": "Mimics natural daylight (UV-free)",
+            "blk_desc": ""
+          }
+        },
+        "32c6c1ee-45d9-4310-ae8e-35abd22ce414": {
+          "type": "Product",
+          "settings": {
+            "blk_icon": "shopify://shop_images/Untitled_design_86.png",
+            "blk_title": "Creates a calming space",
+            "blk_desc": ""
+          }
+        }
+      },
+      "block_order": [
+        "b17a359b-4737-498a-8f9c-369772dab11a",
+        "ea262381-366d-469d-b436-eba77181d154",
+        "9201acd1-caee-41c1-ae9e-21b101ac98c1",
+        "5dbb7c47-3a84-4a12-9832-643fb127776e",
+        "cd5d87e0-7918-4085-a815-924084498d19",
+        "7cef1fa4-d8ff-4858-83a4-0e23f632bc1e",
+        "56025933-f9a2-41e4-8903-a264f2994ff0",
+        "32c6c1ee-45d9-4310-ae8e-35abd22ce414"
+      ],
+      "settings": {
+        "background": "shopify://shop_images/background_health_benefits.jpg",
+        "heading": "Support your daily wellbeing",
+        "description": "<p>Our light therapy lamp is designed to brighten your day and support your natural rhythm — with everyday lifestyle benefits you’ll feel.</p>",
+        "btn_text": "Shop Now",
+        "btn_link": "shopify://products/sad-therapy-lamp-pro-best-seller",
+        "product_img": "shopify://shop_images/Untitled_design_-_2023-10-29T184750.103.png",
+        "mask_1": "shopify://shop_images/clouds.png",
+        "mask_2": "shopify://shop_images/clouds_invert.png"
+      }
+    },
+    "e9078067-51b6-4e6e-ae42-8900d94b3d87": {
+      "type": "index-section-reviews",
+      "blocks": {
+        "07fac6df-75d3-49d6-9ebb-f9cc144bf620": {
+          "type": "Testimonial",
+          "settings": {
+            "enable_reviews": true,
+            "avg_review_star": "5",
+            "review_rating": "5",
+            "content": "Love love love it! I literally look forward to sitting down watching telly and putting this on the side and relaxing, 2/3x a week does the trick for me and it's great because my partner uses it too. Genuinely a very good investment.",
+            "review_name": "Michelle. S",
+            "review_time": "15 mins ago"
+          }
+        },
+        "feb96b2c-896b-41ef-8cc2-d26179710317": {
+          "type": "Testimonial",
+          "settings": {
+            "enable_reviews": true,
+            "avg_review_star": "5",
+            "review_rating": "5",
+            "content": "I bought this for my husband who moans about UK weather being too gloomy - 5 STARS from me and the hubby x",
+            "review_name": "Sarah. W",
+            "review_time": "2 hours ago"
+          }
+        },
+        "3e5895dd-f7fa-4017-8f41-162de7511eda": {
+          "type": "Testimonial",
+          "settings": {
+            "enable_reviews": true,
+            "avg_review_star": "5",
+            "review_rating": "5",
+            "content": "Arrived fast and packaging looks neat too - reviews have been good too so excited to use it soon.",
+            "review_name": "Albert. O",
+            "review_time": "5 hours ago"
+          }
+        },
+        "dbb510b0-e8a8-4455-8510-5120186ff7ee": {
+          "type": "Testimonial",
+          "settings": {
+            "enable_reviews": true,
+            "avg_review_star": "5",
+            "review_rating": "5",
+            "content": "Very good.",
+            "review_name": "Osama. A",
+            "review_time": "5 hours ago"
+          }
+        },
+        "ed0c24e3-ca75-49bc-8196-ba97dee672dc": {
+          "type": "Testimonial",
+          "settings": {
+            "enable_reviews": true,
+            "avg_review_star": "2",
+            "review_rating": "2",
+            "content": "I ordered 2 and received 1? Everything looks good but now I'm having to gift it away whilst waiting for mine. Will update review once issue is resolved - <br><br>\n\n<b>UPDATE: so far customer service has been very helpful I've bumped up the review to 2.</b>",
+            "review_name": "Katie. F",
+            "review_time": "9 hours ago"
+          }
+        },
+        "1ea3bfbd-122a-4cfa-b4e1-9daa65048482": {
+          "type": "Testimonial",
+          "settings": {
+            "enable_reviews": true,
+            "avg_review_star": "3",
+            "review_rating": "3",
+            "content": "Says next day delivery but arrived after 3 days, i contacted customer service they said it's next day given ordered by 4pm but that's not really made clear, nevertheless good product and have told my facebook group about it.",
+            "review_name": "Anthony. M",
+            "review_time": "1 day(s) ago"
+          }
+        },
+        "89aa03f7-0e86-49d2-8884-7c56e2e756a1": {
+          "type": "Testimonial",
+          "settings": {
+            "enable_reviews": true,
+            "avg_review_star": "5",
+            "review_rating": "5",
+            "content": "Loving my Solalamp! It's like a slice of sunshine on my desk.",
+            "review_name": "Matthew. A",
+            "review_time": "1 day(s) ago"
+          }
+        },
+        "b05e6576-8f4a-4c0d-9fbe-e11e3bccdb5a": {
+          "type": "Testimonial",
+          "settings": {
+            "enable_reviews": true,
+            "avg_review_star": "5",
+            "review_rating": "",
+            "content": "Not my first purchase and definitely not my last, I come to this site often as it's always a great 'beneficial' gift for all my friends/relatives, those that travel, those that need more energy, whatever it may be this nifty little gadget for the price of £60 is an absolute steal",
+            "review_name": "Cheryl. L",
+            "review_time": ""
+          }
+        }
+      },
+      "block_order": [
+        "07fac6df-75d3-49d6-9ebb-f9cc144bf620",
+        "feb96b2c-896b-41ef-8cc2-d26179710317",
+        "3e5895dd-f7fa-4017-8f41-162de7511eda",
+        "dbb510b0-e8a8-4455-8510-5120186ff7ee",
+        "ed0c24e3-ca75-49bc-8196-ba97dee672dc",
+        "1ea3bfbd-122a-4cfa-b4e1-9daa65048482",
+        "89aa03f7-0e86-49d2-8884-7c56e2e756a1",
+        "b05e6576-8f4a-4c0d-9fbe-e11e3bccdb5a"
+      ],
+      "settings": {
+        "bg_color": "",
+        "trustpilot": "shopify://shop_images/Untitled_design_67.png",
+        "heading": "Read our fantastic reviews!",
+        "enable_total_review": true,
+        "rating": "4.81",
+        "total_count": "19241"
+      }
+    },
+    "d26e526b-f62e-40dc-8e28-c175bb04f4b9": {
+      "type": "index-section-partner",
+      "blocks": {
+        "86712a89-877a-4d17-b4f6-4e8b724fd619": {
+          "type": "feat_block",
+          "settings": {
+            "image": "shopify://shop_images/brand_01.png"
+          }
+        },
+        "ef35b5a0-46f9-45f8-ab9b-26a25db4161c": {
+          "type": "feat_block",
+          "settings": {
+            "image": "shopify://shop_images/brand_04.png"
+          }
+        },
+        "fdb4d60e-60c7-4c38-b4d5-5353a5ec21e6": {
+          "type": "feat_block",
+          "settings": {
+            "image": "shopify://shop_images/brand_02.png"
+          }
+        },
+        "ea46c2e9-5d23-407c-8b8b-1460c9c6b622": {
+          "type": "feat_block",
+          "settings": {
+            "image": "shopify://shop_images/brand_03.png"
+          }
+        },
+        "b392594b-d525-4535-bdbe-bebd189c426d": {
+          "type": "feat_block",
+          "settings": {
+            "image": "shopify://shop_images/brand_04.png"
+          }
+        },
+        "2a6d6bd9-c1ac-4e66-98ed-16231b8646d4": {
+          "type": "feat_block",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/brand_01.png"
+          }
+        }
+      },
+      "block_order": [
+        "86712a89-877a-4d17-b4f6-4e8b724fd619",
+        "ef35b5a0-46f9-45f8-ab9b-26a25db4161c",
+        "fdb4d60e-60c7-4c38-b4d5-5353a5ec21e6",
+        "ea46c2e9-5d23-407c-8b8b-1460c9c6b622",
+        "b392594b-d525-4535-bdbe-bebd189c426d",
+        "2a6d6bd9-c1ac-4e66-98ed-16231b8646d4"
+      ],
+      "settings": {
+        "bg_color": ""
+      }
+    },
+    "9909869c-8ceb-4c61-aeca-c5bfa49ecdbd": {
+      "type": "index-section-statistics",
+      "blocks": {
+        "d6419d52-001d-42bf-8466-56dc396e3fb7": {
+          "type": "Product",
+          "settings": {
+            "blk_bg": "shopify://shop_images/subtraction_01.png",
+            "blk_color": "",
+            "count": "97%",
+            "blk_text": "noticed a positive difference"
+          }
+        },
+        "14ecb46e-3e05-4073-81be-33a6bd7da808": {
+          "type": "Product",
+          "settings": {
+            "blk_bg": "shopify://shop_images/subtraction_02.png",
+            "blk_color": "",
+            "count": "87",
+            "blk_text": "felt better during winter months"
+          }
+        },
+        "387fd137-3b5d-4df1-ab34-b94bfeefd5fc": {
+          "type": "Product",
+          "settings": {
+            "blk_bg": "shopify://shop_images/subtraction_03.png",
+            "blk_color": "#404042",
+            "count": "95",
+            "blk_text": "reported a lift in mood and wellbeing"
+          }
+        },
+        "dd0ef72d-0913-42cf-9e37-3402c815d5d2": {
+          "type": "Product",
+          "settings": {
+            "blk_bg": "shopify://shop_images/subtraction_04.png",
+            "blk_color": "",
+            "count": "77",
+            "blk_text": "said they felt more focused"
+          }
+        }
+      },
+      "block_order": [
+        "d6419d52-001d-42bf-8466-56dc396e3fb7",
+        "14ecb46e-3e05-4073-81be-33a6bd7da808",
+        "387fd137-3b5d-4df1-ab34-b94bfeefd5fc",
+        "dd0ef72d-0913-42cf-9e37-3402c815d5d2"
+      ],
+      "settings": {
+        "background": "shopify://shop_images/background_figures.jpg",
+        "title": "Our Solalamp Research ♡",
+        "title_color": "",
+        "enable_klarna_blk": true,
+        "klarna_link": "shopify://products/sad-therapy-lamp-best-seller",
+        "klarna_bg": "",
+        "klarna_color": "",
+        "klarna_text": "Pay later, get it tomorrow",
+        "klarna_icon": "shopify://shop_images/klarna.png"
+      }
+    },
+    "24afd849-37ea-45b2-bed9-a2da148ad97a": {
+      "type": "index-section-feature",
+      "blocks": {
+        "8dfe435c-24ea-4f19-9363-8da1ea82b3f4": {
+          "type": "Product",
+          "settings": {
+            "product_image": "shopify://shop_images/compare_02.png",
+            "product_thumbnail": "shopify://shop_images/Untitled_701_x_701px_649_x_346px_900_x_900px_6.png",
+            "product_title": "The modes!",
+            "product_caption": "Learn more about your next purchase",
+            "btn_text": "Order Now",
+            "btn_link": "shopify://products/sad-therapy-lamp-pro-best-seller",
+            "feat_icon_1": "shopify://shop_images/icon_healthy.png",
+            "feat_img_1": "shopify://shop_images/compare_02.png",
+            "feat_title_1": "10+ White Noise Soundtracks",
+            "feat_desc_1": "<p>Consists of 10+ most popular white noise sounds, featuring water droplets, flowing water, croaking of frogs, summer insects, birds, ocean sounds, thunderstorms, stars, alpha & piano.</p>",
+            "feat_icon_2": "shopify://shop_images/icon_time.png",
+            "feat_img_2": "shopify://shop_images/compare_01.png",
+            "feat_title_2": "Adjustable Colours & Brightness",
+            "feat_desc_2": "<p>Adjust your Lamp's colour and brightness settings to your preferred levels for a personalised light intake experience.</p>",
+            "feat_icon_3": "shopify://shop_images/icon_added.png",
+            "feat_img_3": "shopify://shop_images/compare_02.png",
+            "feat_title_3": "Timed Display",
+            "feat_desc_3": "<p>Beneficial for regulating light exposure, aligning with your body's natural rhythm, and providing convenience by automating on/off cycles</p>",
+            "feat_icon_4": "shopify://shop_images/icon_tablet.png",
+            "feat_img_4": "shopify://shop_images/compare_02.png",
+            "feat_title_4": "Focus",
+            "feat_desc_4": "<p>Delivers clear, crisp light to enhance concentration and productivity.</p>",
+            "feat_icon_5": "shopify://shop_images/icon_uv_protect_2.png",
+            "feat_img_5": "shopify://shop_images/compare_02.png",
+            "feat_title_5": "UV-Free Therapy Light",
+            "feat_desc_5": "<p>Ensures safety for your skin and eyes during light therapy.</p>",
+            "feat_icon_6": "shopify://shop_images/icon_tab_stand.png",
+            "feat_img_6": "shopify://shop_images/compare_02.png",
+            "feat_title_6": "Portable, Foldable & Sturdy Bracket",
+            "feat_desc_6": "<p>Essential for practicality, versatility, and effective light therapy in any angle, any-time, anywhere!</p>"
+          }
+        }
+      },
+      "block_order": [
+        "8dfe435c-24ea-4f19-9363-8da1ea82b3f4"
+      ],
+      "settings": {
+        "background": "shopify://shop_images/background_features.jpg"
+      }
+    },
+    "7ddac770-0374-4a3d-b290-633acf897ddd": {
+      "type": "index-section-comparssion",
+      "blocks": {
+        "38b8fa7b-fa15-402d-afeb-6ad718deff0c": {
+          "type": "compare-blk",
+          "settings": {
+            "blk_img": "shopify://shop_images/compare_02.png",
+            "blk_title": "Light Therapy Lamp",
+            "include_feat_1": true,
+            "include_feat_2": true,
+            "include_feat_3": true,
+            "include_feat_4": true,
+            "include_feat_5": true,
+            "include_feat_6": true,
+            "include_feat_7": true,
+            "include_feat_8": true,
+            "include_feat_9": true,
+            "include_feat_10": true,
+            "btn_text": "Order Now",
+            "btn_url": "shopify://products/sad-therapy-lamp-pro-best-seller"
+          }
+        },
+        "0b42f043-1e73-44dc-92e3-f3a25cccc087": {
+          "type": "compare-blk",
+          "settings": {
+            "blk_img": "shopify://shop_images/Untitled_design_-_2023-08-30T204517.835.png",
+            "blk_title": "Others",
+            "include_feat_1": true,
+            "include_feat_2": false,
+            "include_feat_3": false,
+            "include_feat_4": true,
+            "include_feat_5": true,
+            "include_feat_6": false,
+            "include_feat_7": false,
+            "include_feat_8": false,
+            "include_feat_9": true,
+            "include_feat_10": false,
+            "btn_text": "",
+            "btn_url": "shopify://products/sad-therapy-lamp-pro-best-seller"
+          }
+        },
+        "fa17b4ee-1c03-4f01-9d01-93a58679f7b5": {
+          "type": "compare-blk",
+          "disabled": true,
+          "settings": {
+            "blk_img": "shopify://shop_images/compare_03_1713b5de-0595-433e-8bf5-2b533e0ef4a8.png",
+            "blk_title": "Wake-up Alarm",
+            "include_feat_1": true,
+            "include_feat_2": true,
+            "include_feat_3": false,
+            "include_feat_4": false,
+            "include_feat_5": true,
+            "include_feat_6": true,
+            "include_feat_7": true,
+            "include_feat_8": true,
+            "include_feat_9": true,
+            "include_feat_10": true,
+            "btn_text": "Buy Now",
+            "btn_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "38b8fa7b-fa15-402d-afeb-6ad718deff0c",
+        "0b42f043-1e73-44dc-92e3-f3a25cccc087",
+        "fa17b4ee-1c03-4f01-9d01-93a58679f7b5"
+      ],
+      "settings": {
+        "subtitle": "Why Solalamp is #1!",
+        "title": "We've compared our products to the markets!",
+        "list_items": "<p>10,000 LUX Light</p>\t\t\t<p>40+ Health &amp; Physical Benefits</p>\t\t\t<p>Under £40?</p>\t\t\t\t\t<p>Customisable colours and brightness modes</p>\n<p>Lightweight &amp; portable</p>\n<p>Source of Vitamin D</p>\n<p>User Friendly</p>\n<p>3 Year Warranty</p>\n<p>UV Free Light</p>\n<p>Energy Efficient</p>"
+      }
+    },
+    "100ce06e-4fb2-4c82-9be4-af7c0bb1e047": {
+      "type": "index-section-image-with-text",
+      "blocks": {
+        "da9d6c53-e925-4bcd-ab4b-afe505dd6004": {
+          "type": "work-blk",
+          "settings": {
+            "blk_img": "shopify://shop_images/1.png",
+            "blk_count": "01.",
+            "blk_title": "Position your lamp!",
+            "blk_desc": "<p>Locate the best spot for your lamp. It's light and portable, so you can easily move it around. You can position it horizontally or vertically, often near your bedside or work desk.</p>",
+            "btn_text": "Shop Now",
+            "btn_url": "shopify://products/sad-therapy-lamp-pro-best-seller"
+          }
+        },
+        "b16bc6b0-21a9-40b7-b7ce-4fb6153b5ab9": {
+          "type": "work-blk",
+          "settings": {
+            "blk_img": "shopify://shop_images/2_ac74f412-fcbf-4250-a4b4-c84b7dbdaf74.png",
+            "blk_count": "02.",
+            "blk_title": "Customise to your preference!",
+            "blk_desc": "<p>Adjust the lamp to your liking. Whether you prefer a lower or higher brightness, have a specific colour preference, or enjoy white noise, tailor the settings to your needs. Angle the lamp towards your face, chin, forehead, or wherever you find most comfortable.</p>",
+            "btn_text": "Shop Now",
+            "btn_url": "shopify://products/sad-therapy-lamp-pro-best-seller"
+          }
+        },
+        "e58aadb7-acc5-4f6a-b28b-6c94c707b3a4": {
+          "type": "work-blk",
+          "settings": {
+            "blk_img": "shopify://shop_images/3_d63c0b75-bb34-4c05-a3ea-7dfd31ee0f10.png",
+            "blk_count": "03.",
+            "blk_title": "Enjoy the benefits!",
+            "blk_desc": "<p>Make the most of the advantages offered by the Solalamp. Incorporate its use into your daily routine for 10-30 minutes and enjoy the positive outcomes it brings.</p>",
+            "btn_text": "Shop Now",
+            "btn_url": "shopify://products/sad-therapy-lamp-pro-best-seller"
+          }
+        }
+      },
+      "block_order": [
+        "da9d6c53-e925-4bcd-ab4b-afe505dd6004",
+        "b16bc6b0-21a9-40b7-b7ce-4fb6153b5ab9",
+        "e58aadb7-acc5-4f6a-b28b-6c94c707b3a4"
+      ],
+      "settings": {
+        "title": "How does it work?"
+      }
+    }
+  },
+  "order": [
+    "9e48dba4-7db9-41ba-8489-236d2341a660",
+    "0b4df734-89ab-457b-9589-26af92236886",
+    "c73e37a3-3c67-4408-8191-cb3f78d042fe",
+    "436e5a46-9200-4e3f-81a4-6ac7bc372f87",
+    "e9078067-51b6-4e6e-ae42-8900d94b3d87",
+    "d26e526b-f62e-40dc-8e28-c175bb04f4b9",
+    "9909869c-8ceb-4c61-aeca-c5bfa49ecdbd",
+    "24afd849-37ea-45b2-bed9-a2da148ad97a",
+    "7ddac770-0374-4a3d-b290-633acf897ddd",
+    "100ce06e-4fb2-4c82-9be4-af7c0bb1e047"
+  ]
+}

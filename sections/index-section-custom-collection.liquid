@@ -1,0 +1,194 @@
+<section id="blocks">
+  <div class="contain">
+    {% for block in section.blocks %}
+      <div class="wrapper">
+          {% if block.settings.img != blank %}
+              <div class="image">
+                  <img src="{{ block.settings.img | img_url:'' }}" alt="">
+              </div>
+            {% else %}
+              <div class="image">
+              <img src="{{ block.settings.product.featured_image | img_url:'' }}" alt="">
+              </div>
+           {% endif %}
+          <div class="content">
+              <div class="inner">
+                  <div class="column">
+                      {% if block.settings.heading != blank %}
+                        <h3>{{ block.settings.heading }}</h3>
+                      {% else %}
+                         <h3>{{ block.settings.product.title }}</h3>
+                      {% endif %}
+                      {% if block.settings.enable_reviews %}
+                      <div class="rating">
+                          <div class="stars">
+                            {% if block.settings.avg_review_star == '1' %}
+                              <!-- <i class="fas fa-star"></i> -->
+                                <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                                <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                                <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                                <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                                <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              {% endif %}
+                  
+                              {% if block.settings.avg_review_star == '2' %}
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              {% endif %}
+                  
+                              {% if block.settings.avg_review_star == '3' %}
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              {% endif %}
+                  
+                              {% if block.settings.avg_review_star == '4' %}
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              {% endif %}
+                  
+                              {% if block.settings.avg_review_star == '5' %}
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star.png?v=1692736789">
+                              <img src="https://cdn.shopify.com/s/files/1/0714/6376/4269/files/star-half.png?v=1692736789">
+                            {% endif %}
+                          </div>
+                          {% if block.settings.review_count != blank %}
+                           <strong>({{ block.settings.review_count }} reviews)</strong>
+                          {% endif %}
+                      </div>
+                      {% endif %}
+                      {% if block.settings.new_price != blank and block.settings.old_price != blank %}
+                        <div class="pro-price"><del>{{ block.settings.old_price }}</del><span>{{ block.settings.new_price }}</span></div>
+                      {% else %}
+                       <div class="pro-price">{{ block.settings.product.price | money | remove: '.00' }} </div>
+                      {% endif %}
+
+                      {% if block.settings.btn_text != blank %}
+                        <a href="{% if block.settings.btn_url != blank %}{{ block.settings.btn_url }}{% else %}{{ block.settings.product.url }}{% endif %}" class="btn btn_orange">{{ block.settings.btn_text }}</a>
+                      {% endif %}
+                  </div>
+                  <div class="column">
+                  {% if block.settings.list_items != blank %}
+                    <ul class="list">
+                        {{ block.settings.list_items }}
+                    </ul>
+                  {% endif %}
+                  </div>
+              </div>
+          </div>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+	<!-- blocks -->
+
+{% schema %}
+  {
+    "name": "Custom Collection",
+    "settings": [
+      {
+        "type": "text",
+        "id": "heading",
+        "label": "Heading"
+      }
+    ],
+     "blocks":[
+      {
+      "type":"Product",
+      "name":"Product Block",
+      "settings":
+        [
+          {
+            "type": "product",
+            "id": "product",
+            "label": "Select Product",
+            "info":"Select Product to get Product Information you can also add product information manually"
+          },
+          {
+            "type": "text",
+            "id": "tag",
+            "label": "Add Product Badge"
+          },
+          {
+            "type": "image_picker",
+            "id": "img",
+            "label": "Select Product Image"
+          },
+          {
+            "type": "text",
+            "id": "heading",
+            "label": "Heading"
+          },
+          {
+            "type": "checkbox",
+            "id": "enable_reviews",
+            "label": "Show or hide reviews",
+            "default": true
+          },
+          {
+            "type": "select",
+            "id": "avg_review_star",
+            "options": [
+                { "value": "1", "label": "1 Star"},
+                { "value": "2", "label": "2 Stars"},
+                { "value": "3", "label": "3 stars"},
+                { "value": "4", "label": "4 Stars"},
+                { "value": "5", "label": "5 stars"}
+            ],
+            "label": "Select AverageRviewe Rating Stars"
+          },
+          {
+            "type": "text",
+            "id": "review_count",
+            "label": "Add Total Numbers Of Reviews"
+          },
+          {
+            "type": "text",
+            "id": "old_price",
+            "label": "Add Old Price"
+          },
+          {
+            "type": "text",
+            "id": "new_price",
+            "label": "Add New Price"
+          },
+          {
+            "type": "text",
+            "id": "btn_text",
+            "label": "Add Button Text"
+          },
+          {
+            "type": "url",
+            "id": "btn_url",
+            "label": "Add Button link"
+          },
+          {
+            "type": "html",
+            "id": "list_items",
+            "label": "Add List items"
+          }
+        ]
+      }
+    ],
+"presets": [
+    {
+      "name": "Custom Collection",
+      "category": "Custom Sections"
+    }
+]
+  }
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}
+
+
+

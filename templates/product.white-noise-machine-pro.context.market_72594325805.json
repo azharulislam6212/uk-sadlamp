@@ -1,0 +1,46 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.white-noise-machine-pro.json",
+  "context": {
+    "market": "ireland-🏆"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "d8edf81f-98eb-4212-8baf-07b91878cb6d": {
+          "settings": {
+            "title": "Free Express Ireland Delivery",
+            "content": "<p>Place your order before 4pm and receive your White Noise Machine Pro 4D Audio within 3 working days!</p>"
+          }
+        }
+      }
+    },
+    "index_section_comparssion_tdDWtL": {
+      "settings": {},
+      "blocks": {
+        "compare_blk_ba8Q7R": {
+          "settings": {
+            "include_feat_1": false,
+            "include_feat_2": false,
+            "include_feat_3": false,
+            "include_feat_5": false,
+            "include_feat_6": false,
+            "include_feat_7": false,
+            "include_feat_8": false,
+            "include_feat_9": false,
+            "include_feat_10": false
+          }
+        }
+      }
+    }
+  }
+}

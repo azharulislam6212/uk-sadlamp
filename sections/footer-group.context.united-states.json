@@ -1,0 +1,33 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "footer-group.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "footer": {
+      "settings": {},
+      "blocks": {
+        "links": {
+          "settings": {
+            "menu": "footer-menu-usa"
+          }
+        },
+        "119c46f3-7ecc-4895-b197-65355df7ee90": {
+          "settings": {
+            "address": "AJ Sells LLC, 167 Madison Avenue, New York City, NY 10016.",
+            "email": "help@sola-lamp.com"
+          }
+        }
+      }
+    }
+  }
+}

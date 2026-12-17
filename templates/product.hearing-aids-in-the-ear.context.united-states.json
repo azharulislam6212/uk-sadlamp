@@ -1,0 +1,37 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.hearing-aids-in-the-ear.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "offer_DNqThd": {
+          "settings": {
+            "content": "<p>Place your order before <strong>4pm</strong> and receive your <strong>Rechargeable Invisible Hearing Aids 5-10 working days!</strong></p>"
+          }
+        }
+      }
+    },
+    "b197fd10-49a7-4777-8ca8-5dcea7c01833": {
+      "settings": {},
+      "blocks": {
+        "template--20437165048109__b197fd10-49a7-4777-8ca8-5dcea7c01833-headings-1": {
+          "settings": {
+            "heading_1": ""
+          }
+        }
+      }
+    }
+  }
+}

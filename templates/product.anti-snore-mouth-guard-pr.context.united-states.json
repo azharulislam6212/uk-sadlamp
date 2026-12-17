@@ -1,0 +1,38 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "product.anti-snore-mouth-guard-pr.json",
+  "context": {
+    "market": "united-states"
+  },
+  "sections": {
+    "main": {
+      "settings": {},
+      "blocks": {
+        "offer_DNqThd": {
+          "settings": {
+            "title": "Free USA Delivery",
+            "content": "<p>Place your order before <strong>4pm</strong> and receive your Anti Snore Mouth Guard Pro <strong>5-10 working days!</strong></p>"
+          }
+        }
+      }
+    },
+    "b197fd10-49a7-4777-8ca8-5dcea7c01833": {
+      "settings": {},
+      "blocks": {
+        "template--20437165048109__b197fd10-49a7-4777-8ca8-5dcea7c01833-headings-1": {
+          "settings": {
+            "heading_1": ""
+          }
+        }
+      }
+    }
+  }
+}
