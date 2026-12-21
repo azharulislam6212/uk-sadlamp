@@ -111,7 +111,8 @@
       "sale_price": "REA-pris",
       "from_price_html": "Från {{ price_min }}",
       "comp_value": "Jämförelsevärde",
-      "pricing_policy": "Prispolicy"
+      "pricing_policy": "Prispolicy",
+      "pricing_policy_close": "Uppfattat"
     },
     "quantity": {
       "label": "Antal",

@@ -111,7 +111,8 @@
       "sale_price": "セール価格",
       "from_price_html": "{{ price_min }}から",
       "comp_value": "比較価格",
-      "pricing_policy": "価格ポリシー"
+      "pricing_policy": "価格ポリシー",
+      "pricing_policy_close": "了解しました"
     },
     "quantity": {
       "label": "数量",

@@ -111,7 +111,8 @@
       "sale_price": "Aanbiedingsprijs",
       "from_price_html": "Van {{ price_min }}",
       "comp_value": "Vergelijkingswaarde",
-      "pricing_policy": "Prijsbeleid"
+      "pricing_policy": "Prijsbeleid",
+      "pricing_policy_close": "Begrepen"
     },
     "quantity": {
       "label": "Aantal",

@@ -111,7 +111,8 @@
       "sale_price": "İndirimli fiyat",
       "from_price_html": "{{ price_min }}'den başlayan",
       "comp_value": "Karşılaştırma değeri",
-      "pricing_policy": "Fiyatlandırma politikası"
+      "pricing_policy": "Fiyatlandırma politikası",
+      "pricing_policy_close": "Anladım"
     },
     "quantity": {
       "label": "Miktar",

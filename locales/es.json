@@ -111,7 +111,8 @@
       "sale_price": "Precio de oferta",
       "from_price_html": "Desde {{ price_min }}",
       "comp_value": "Valor comparativo",
-      "pricing_policy": "Política de precios"
+      "pricing_policy": "Política de precios",
+      "pricing_policy_close": "Entendido"
     },
     "quantity": {
       "label": "Cantidad",

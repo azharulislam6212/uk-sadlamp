@@ -111,7 +111,8 @@
       "sale_price": "Τιμή πώλησης",
       "from_price_html": "Από {{ price_min }}",
       "comp_value": "Συγκριτική αξία",
-      "pricing_policy": "Πολιτική τιμών"
+      "pricing_policy": "Πολιτική τιμών",
+      "pricing_policy_close": "Κατάλαβα"
     },
     "quantity": {
       "label": "Ποσότητα",

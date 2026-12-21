@@ -111,7 +111,8 @@
       "sale_price": "מחיר מבצע",
       "from_price_html": "מ-{{ price_min }}",
       "comp_value": "ערך להשוואה",
-      "pricing_policy": "מדיניות תמחור"
+      "pricing_policy": "מדיניות תמחור",
+      "pricing_policy_close": "הבנתי"
     },
     "quantity": {
       "label": "כמות",

@@ -111,7 +111,8 @@
       "sale_price": "Sale price",
       "from_price_html": "From {{ price_min }}",
       "comp_value": "Comp value",
-      "pricing_policy": "Pricing Policy"
+      "pricing_policy": "Pricing Policy",
+      "pricing_policy_close": "Got it"
     },
     "quantity": {
       "label": "Quantity",

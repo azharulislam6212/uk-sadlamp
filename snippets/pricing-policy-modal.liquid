@@ -9,6 +9,8 @@ parameter "pricing_policy_id"). Content comes from Theme settings > Pricing Poli
 It uses the theme's own dialog system: <pricing-policy-modal> extends the theme's DialogElement (assets/custom.js),
 so it gets the same focus trap, Esc to close, scroll lock and [aria-controls] toggles as the other theme dialogs.
 
+Only one close control is rendered: the button ("Show button" on) or the X icon ("Show button" off).
+
 ********************************************
 Supported variables
 ********************************************
@@ -21,15 +23,24 @@ Supported variables
   if pricing_policy_title == blank
     assign pricing_policy_title = 'product.price.pricing_policy' | t
   endif
+
+  assign pricing_policy_button_label = settings.pricing_policy_button_label
+  if pricing_policy_button_label == blank
+    assign pricing_policy_button_label = 'product.price.pricing_policy_close' | t
+  endif
 -%}
 
 <pricing-policy-modal id="{{ id }}" class="pricing-policy-modal" aria-label="{{ pricing_policy_title | escape }}" tabindex="-1" inert>
   <div class="pricing-policy-modal__overlay" data-pricing-policy-close></div>
 
-  <div class="pricing-policy-modal__content">
-    <button type="button" class="pricing-policy-modal__close" data-pricing-policy-close aria-label="{{ 'general.accessibility.close' | t | escape }}">
-      {%- render 'icon' with 'close' -%}
-    </button>
+  <div class="pricing-policy-modal__content{% unless settings.pricing_policy_show_button %} pricing-policy-modal__content--has-icon{% endunless %}">
+    {%- unless settings.pricing_policy_show_button -%}
+      <button type="button" class="pricing-policy-modal__close-icon" data-pricing-policy-close aria-label="{{ 'general.accessibility.close' | t | escape }}">
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 45 45" fill="none">
+          <path d="M3.75 3.75L41.25 41.25M41.25 3.75L3.75 41.25" stroke="currentColor" stroke-width="7.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+    {%- endunless -%}
 
     <p class="pricing-policy-modal__heading">{{ pricing_policy_title | escape }}</p>
 
@@ -41,6 +52,10 @@ Supported variables
       <div class="pricing-policy-modal__text pricing-policy-modal__text--{{ settings.pricing_policy_alignment | default: 'left' }}">
         {{- settings.pricing_policy_content -}}
       </div>
+    {%- endif -%}
+
+    {%- if settings.pricing_policy_show_button -%}
+      <button type="button" class="pricing-policy-modal__close-button" data-pricing-policy-close>{{ pricing_policy_button_label | escape }}</button>
     {%- endif -%}
   </div>
 </pricing-policy-modal>

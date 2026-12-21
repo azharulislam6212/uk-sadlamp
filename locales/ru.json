@@ -111,7 +111,8 @@
       "sale_price": "Цена по акции",
       "from_price_html": "От {{ price_min }}",
       "comp_value": "Сравнительная стоимость",
-      "pricing_policy": "Ценовая политика"
+      "pricing_policy": "Ценовая политика",
+      "pricing_policy_close": "Понятно"
     },
     "quantity": {
       "label": "Количество",

@@ -113,7 +113,8 @@
       "sale_price": "Znižana cena",
       "from_price_html": "Že od {{ price_min }}",
       "comp_value": "Primerjalna vrednost",
-      "pricing_policy": "Cenovna politika"
+      "pricing_policy": "Cenovna politika",
+      "pricing_policy_close": "Razumem"
     },
     "quantity": {
       "label": "Količina",

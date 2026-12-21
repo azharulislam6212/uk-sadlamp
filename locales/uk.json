@@ -111,7 +111,8 @@
       "sale_price": "Ціна зі знижкою",
       "from_price_html": "Від {{ price_min }}",
       "comp_value": "Порівняльна вартість",
-      "pricing_policy": "Цінова політика"
+      "pricing_policy": "Цінова політика",
+      "pricing_policy_close": "Зрозуміло"
     },
     "quantity": {
       "label": "Кількість",

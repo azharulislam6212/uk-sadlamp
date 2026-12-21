@@ -2163,8 +2163,8 @@ compare-at-price.text-subdued.line-through {
 .pricing-policy__button {
   display: inline-flex;
   align-items: center;
-  gap: 0.8125rem; /* 13px */
-  margin: -0.0625rem 0 0; /* 12px between the two baselines */
+  gap: 4px;
+  margin: 2px 0 0;
   padding: 0;
   background: none;
   border: 0;
@@ -2174,7 +2174,7 @@ compare-at-price.text-subdued.line-through {
   font-weight: normal;
   line-height: 1;
   letter-spacing: 0;
-  color: var(--price-compare-color);
+  color: var(--price-compare-color); /* store color: Theme settings > Colors > Price color > Compare-at price */
 }
 
 .pricing-policy__button:hover {
@@ -2183,8 +2183,8 @@ compare-at-price.text-subdued.line-through {
 
 .pricing-policy__icon {
   flex-shrink: 0;
-  width: 0.5625rem; /* 9px */
-  height: 0.5625rem;
+  width: 14px;
+  height: 14px;
 }
 
 /* Product page price (design comp-value-price.svg): big price | compare-at with "Comp value" under it | Sale badge */
@@ -2261,7 +2261,7 @@ compare-at-price.text-subdued.line-through {
   line-height: 1.2;
 }
 
-/* Pricing Policy popup (design Pop-up-sola.svg: 732 x 377px white card, 25px corners, 63px sides, black text) */
+/* Pricing Policy popup (design policy-modal.svg: white card, max 508px, 25px corners) */
 .pricing-policy-modal {
   position: fixed;
   inset: 0;
@@ -2269,7 +2269,7 @@ compare-at-price.text-subdued.line-through {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: var(--spacing-4);
+  padding: 20px 15px;
   visibility: hidden;
   opacity: 0;
   transition: opacity 0.3s ease, visibility 0s linear 0.3s;
@@ -2289,21 +2289,22 @@ compare-at-price.text-subdued.line-through {
 
 .pricing-policy-modal__content {
   position: relative;
+  box-sizing: border-box;
   width: 100%;
-  max-width: 45.75rem; /* 732px */
-  max-height: calc(100vh - 2rem);
-  max-height: calc(100dvh - 2rem);
+  max-width: 508px;
+  max-height: calc(100vh - 40px);
+  max-height: calc(100dvh - 40px);
   overflow-y: auto;
-  padding: 3.5rem 1.5rem 2.5rem;
+  padding: 28px 24px 26px;
   background: #ffffff;
   color: #000000;
   border-radius: 25px;
   font-family: var(--text-font-family);
-  font-size: 1rem;
-  line-height: 1.5625; /* 25px */
+  font-size: 16px;
+  line-height: 21px;
   letter-spacing: 0;
   text-align: start;
-  transform: translateY(1rem) scale(0.97);
+  transform: translateY(20px) scale(0.97);
   transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
@@ -2311,52 +2312,29 @@ compare-at-price.text-subdued.line-through {
   transform: none;
 }
 
-.pricing-policy-modal__close {
-  position: absolute;
-  top: 0.625rem;
-  inset-inline-end: 0.6875rem;
-  display: grid;
-  place-items: center;
-  width: 2.75rem;
-  height: 2.75rem;
-  padding: 0;
-  background: none;
-  border: 0;
-  border-radius: 50%;
-  color: inherit;
-  cursor: pointer;
-}
-
-.pricing-policy-modal__close:hover {
-  opacity: 0.7;
-}
-
-.pricing-policy-modal__close:focus-visible {
-  box-shadow: 0 0 0 2px currentColor;
-}
-
-.pricing-policy-modal__close svg {
-  width: 1.6rem;
-  height: 1.6rem;
-  stroke-width: 2.35;
-  stroke-linecap: round;
-}
-
-/* Heading and subheading always stay at the start */
+/* Heading (divider under it) and subheading: store text color (Theme settings > Colors > Text), always at the start */
 .pricing-policy-modal .pricing-policy-modal__heading {
-  margin: 0 0 1.5625rem;
+  margin: 0 0 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #c0c0c0;
   font-family: var(--heading-font-family);
-  font-size: 1.5rem;
+  font-size: 25px;
   font-weight: var(--heading-font-weight);
   font-style: var(--heading-font-style);
-  line-height: 1.2;
-  letter-spacing: var(--heading-letter-spacing);
+  line-height: 30px;
+  letter-spacing: 0;
+  color: rgb(var(--text-primary));
 }
 
 .pricing-policy-modal .pricing-policy-modal__subheading {
-  margin: 0 0 1.5625rem;
+  margin: 0 0 20px;
   font-weight: bold;
   line-height: inherit;
+  color: rgb(var(--text-primary));
+}
+
+.pricing-policy-modal__text {
+  color: #6f6d6d;
 }
 
 .pricing-policy-modal__text :is(p, ul, ol, li) {
@@ -2364,12 +2342,17 @@ compare-at-price.text-subdued.line-through {
   line-height: inherit;
 }
 
-.pricing-policy-modal__text > * + * {
-  margin-block-start: 1.5625rem;
+.pricing-policy-modal .pricing-policy-modal__text > * + * {
+  margin-block-start: 20px;
+}
+
+.pricing-policy-modal__text strong {
+  font-weight: bold;
+  color: inherit;
 }
 
 .pricing-policy-modal__text :is(ul, ol) {
-  padding-inline-start: 1.25rem;
+  padding-inline-start: 20px;
   list-style: disc;
 }
 
@@ -2381,7 +2364,7 @@ compare-at-price.text-subdued.line-through {
   text-decoration: underline;
 }
 
-/* Theme settings > Pricing Policy > Text alignment (popup content only) */
+/* Theme settings > Pricing Policy > Content alignment (popup content only) */
 .pricing-policy-modal__text--left {
   text-align: left;
 }
@@ -2398,14 +2381,89 @@ compare-at-price.text-subdued.line-through {
   text-align: justify;
 }
 
-@media screen and (min-width: 700px) {
-  .pricing-policy-modal__content {
-    min-height: 23.5625rem; /* 377px */
-    padding: 4rem 3.9375rem; /* 64px 63px */
+/* "Got it" button ("Show button" on): full width dark pill */
+.pricing-policy-modal__close-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 45px;
+  margin: 20px 0 0;
+  padding: 0 24px;
+  background: #242735;
+  color: #ffffff;
+  border: 0;
+  border-radius: 999px;
+  font-family: var(--text-font-family);
+  font-size: 17px;
+  font-weight: bold;
+  line-height: 1.2;
+  letter-spacing: 0;
+  text-align: center;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.pricing-policy-modal__close-button:hover {
+  opacity: 0.88;
+}
+
+.pricing-policy-modal__close-button:focus-visible {
+  box-shadow: 0 0 0 3px #ffffff, 0 0 0 5px #242735;
+}
+
+/* Close X ("Show button" off): 16px icon in line with the heading, 44px tap area */
+.pricing-policy-modal__close-icon {
+  position: absolute;
+  top: 21px;
+  inset-inline-end: 12px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 50%;
+  color: #000000;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.pricing-policy-modal__close-icon:hover {
+  opacity: 0.6;
+}
+
+.pricing-policy-modal__close-icon:focus-visible {
+  box-shadow: 0 0 0 2px currentColor;
+}
+
+/* Keep a long heading from running under the X (the divider stays full width) */
+.pricing-policy-modal__content--has-icon .pricing-policy-modal__heading {
+  padding-inline-end: 36px;
+}
+
+/* Stop the page shifting sideways when the scrollbar is hidden */
+html {
+  scrollbar-gutter: stable;
+}
+
+@media screen and (min-width: 750px) {
+  .pricing-policy-modal {
+    padding-inline: 30px;
   }
 
-  .pricing-policy-modal .pricing-policy-modal__heading {
-    font-size: 1.875rem; /* 30px */
+  .pricing-policy-modal__content {
+    padding: 34px 33px 32px;
+  }
+
+  .pricing-policy-modal__close-icon {
+    top: 27px;
+    inset-inline-end: 21px;
   }
 }
 

@@ -111,7 +111,8 @@
       "sale_price": "Preț redus",
       "from_price_html": "De la {{ price_min }}",
       "comp_value": "Valoare comparativă",
-      "pricing_policy": "Politica de prețuri"
+      "pricing_policy": "Politica de prețuri",
+      "pricing_policy_close": "Am înțeles"
     },
     "quantity": {
       "label": "Cantitate",

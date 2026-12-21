@@ -111,7 +111,8 @@
       "sale_price": "Salgspris",
       "from_price_html": "Fra {{ price_min }}",
       "comp_value": "Sammenligningsværdi",
-      "pricing_policy": "Prispolitik"
+      "pricing_policy": "Prispolitik",
+      "pricing_policy_close": "Forstået"
     },
     "quantity": {
       "label": "Antal",

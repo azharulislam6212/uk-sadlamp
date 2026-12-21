@@ -111,7 +111,8 @@
       "sale_price": "Akcijas cena",
       "from_price_html": "No {{ price_min }}",
       "comp_value": "Salīdzināmā vērtība",
-      "pricing_policy": "Cenu politika"
+      "pricing_policy": "Cenu politika",
+      "pricing_policy_close": "Sapratu"
     },
     "quantity": {
       "label": "Daudzums",

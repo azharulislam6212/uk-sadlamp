@@ -113,7 +113,8 @@
       "sale_price": "Prodejní cena",
       "from_price_html": "Od {{ price_min }}",
       "comp_value": "Srovnávací hodnota",
-      "pricing_policy": "Cenová politika"
+      "pricing_policy": "Cenová politika",
+      "pricing_policy_close": "Rozumím"
     },
     "quantity": {
       "label": "Množství",

@@ -111,7 +111,8 @@
       "sale_price": "Alennushinta",
       "from_price_html": "Alkaen {{ price_min }}",
       "comp_value": "Vertailuarvo",
-      "pricing_policy": "Hinnoittelukäytäntö"
+      "pricing_policy": "Hinnoittelukäytäntö",
+      "pricing_policy_close": "Selvä"
     },
     "quantity": {
       "label": "Määrä",

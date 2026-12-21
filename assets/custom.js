@@ -57,7 +57,7 @@ document.addEventListener(
       }
 
       get initialFocus() {
-        return this.querySelector(".pricing-policy-modal__close") || this;
+        return this.querySelector("button[data-pricing-policy-close]") || this;
       }
 
       _showTransition() {

@@ -111,7 +111,8 @@
       "sale_price": "할인 가격",
       "from_price_html": "{{ price_min }}부터",
       "comp_value": "비교 가격",
-      "pricing_policy": "가격 정책"
+      "pricing_policy": "가격 정책",
+      "pricing_policy_close": "확인"
     },
     "quantity": {
       "label": "수량",

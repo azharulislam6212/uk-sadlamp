@@ -9,10 +9,10 @@
  */
 {
   "markets": {
-    "ireland-🏆": {
+    "united-states": {
       "parent": "@default"
     },
-    "united-states": {
+    "ireland-🏆": {
       "parent": "@default"
     },
     "gb": {

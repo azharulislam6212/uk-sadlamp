@@ -111,7 +111,8 @@
       "sale_price": "السعر بعد الخصم",
       "from_price_html": "السعر من {{ price_min }}",
       "comp_value": "القيمة المرجعية",
-      "pricing_policy": "سياسة التسعير"
+      "pricing_policy": "سياسة التسعير",
+      "pricing_policy_close": "حسنًا"
     },
     "quantity": {
       "label": "الكمية",

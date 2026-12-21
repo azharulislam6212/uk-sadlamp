@@ -112,7 +112,8 @@
       "sale_price": "Pardavimo kaina",
       "from_price_html": "Nuo {{ price_min }}",
       "comp_value": "Palyginamoji vertė",
-      "pricing_policy": "Kainodaros politika"
+      "pricing_policy": "Kainodaros politika",
+      "pricing_policy_close": "Supratau"
     },
     "quantity": {
       "label": "Kiekis",

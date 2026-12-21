@@ -111,7 +111,8 @@
       "sale_price": "Salgspris",
       "from_price_html": "Fra {{ price_min }}",
       "comp_value": "Sammenligningsverdi",
-      "pricing_policy": "Prispolicy"
+      "pricing_policy": "Prispolicy",
+      "pricing_policy_close": "Skjønner"
     },
     "quantity": {
       "label": "Antall",

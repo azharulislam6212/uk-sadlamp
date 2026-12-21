@@ -111,7 +111,8 @@
       "sale_price": "促銷價",
       "from_price_html": "{{ price_min }} 起",
       "comp_value": "參考價值",
-      "pricing_policy": "定價政策"
+      "pricing_policy": "定價政策",
+      "pricing_policy_close": "知道了"
     },
     "quantity": {
       "label": "數量",

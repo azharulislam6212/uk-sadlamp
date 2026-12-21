@@ -113,7 +113,8 @@
       "sale_price": "Cena promocyjna",
       "from_price_html": "Od {{ price_min }}",
       "comp_value": "Wartość porównawcza",
-      "pricing_policy": "Polityka cenowa"
+      "pricing_policy": "Polityka cenowa",
+      "pricing_policy_close": "Rozumiem"
     },
     "quantity": {
       "label": "Ilość",
